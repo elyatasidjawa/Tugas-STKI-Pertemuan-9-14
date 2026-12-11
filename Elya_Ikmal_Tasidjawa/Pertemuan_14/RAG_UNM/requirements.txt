@@ -1,0 +1,11 @@
+flask
+sentence-transformers
+rank-bm25
+chromadb
+transformers
+torch
+numpy
+pandas
+pypdf
+requests
+beautifulsoup4

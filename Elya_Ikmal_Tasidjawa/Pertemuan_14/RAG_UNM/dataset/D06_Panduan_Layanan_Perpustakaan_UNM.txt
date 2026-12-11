@@ -1,0 +1,56 @@
+# D06 - Panduan Layanan Perpustakaan Universitas Negeri Makassar
+
+## 1. Pendaftaran Anggota Perpustakaan
+
+Pendaftaran anggota perpustakaan UNM dilakukan secara daring melalui website lib.unm.ac.id. Calon anggota memilih fitur Pendaftaran Anggota dan mengisi formulir yang tersedia. Setelah formulir diisi, calon anggota menyiapkan foto setengah badan dengan wajah menghadap lurus ke depan dan latar belakang polos, kemudian mengunggah foto tersebut.
+
+Setelah petugas melakukan aktivasi, anggota dapat mengunjungi Gedung Perpustakaan lantai 3 untuk memperoleh Kartu Anggota Perpustakaan. Pembuatan kartu anggota tidak dikenakan biaya dan kartu berlaku hingga enam tahun.
+
+Anggota dapat memanfaatkan berbagai layanan perpustakaan, seperti peminjaman buku, ruang co-working space, dan fasilitas lainnya.
+
+## 2. Pengajuan Surat Keterangan Bebas Pustaka
+
+Surat Keterangan Bebas Pustaka (SKBP) dapat diajukan secara daring melalui website lib.unm.ac.id. Mahasiswa memilih fitur Bebas Pustaka, mengunggah berkas pengantar dari Jurusan atau Fakultas, kemudian mengisi data pada formulir yang tersedia.
+
+Sebelum pengajuan, mahasiswa harus memastikan tidak memiliki tunggakan atau denda peminjaman buku. Setelah permohonan diverifikasi oleh petugas, mahasiswa dapat mengunduh Surat Keterangan Bebas Pustaka.
+
+## 3. Penyetoran Karya Ilmiah
+
+Penyetoran karya ilmiah seperti skripsi, tesis, dan disertasi dilakukan melalui website UPT Perpustakaan UNM.
+
+Pengguna memilih menu Layanan, kemudian Repository Karya Ilmiah. Selanjutnya, pengguna memilih tombol Upload Karya Ilmiah dan melengkapi data yang diminta.
+
+Setelah dokumen diunggah, pengguna menunggu proses verifikasi oleh petugas. Apabila dokumen telah terverifikasi, pengguna dapat mengunduh Surat Pernyataan Penyerahan Karya Ilmiah.
+
+## 4. Jam Operasional Perpustakaan
+
+Jam operasional UPT Perpustakaan Universitas Negeri Makassar adalah sebagai berikut:
+
+- Senin sampai Jumat: 07.30–17.00 WITA.
+- Sabtu, Minggu, dan hari libur nasional: Tutup.
+
+Perpustakaan tidak memiliki jam istirahat. Petugas tetap memberikan pelayanan selama jam operasional berlangsung.
+
+## 5. Denda Keterlambatan Pengembalian Buku
+
+Denda keterlambatan pengembalian buku di Perpustakaan UNM sebesar Rp5.000 per hari untuk setiap buku.
+
+Ketentuan denda tersebut mengacu pada SK Rektor Nomor 570/UN36/HK/2025 tanggal 5 Maret 2025.
+
+## 6. Penggantian Kartu Anggota Perpustakaan
+
+Apabila Kartu Anggota Perpustakaan hilang, anggota dapat mengurus penggantian kartu dengan mengunjungi Ruang IT bagian Keanggotaan di Gedung Perpustakaan lantai 2.
+
+Anggota perlu mengisi Formulir Penggantian Kartu Anggota Perpustakaan. Biaya penggantian kartu sebesar Rp10.000.
+
+## 7. Website Perpustakaan
+
+Website resmi UPT Perpustakaan Universitas Negeri Makassar:
+
+https://lib.unm.ac.id/
+
+Website tersebut menyediakan informasi dan akses berbagai layanan perpustakaan UNM.
+
+## Sumber
+
+UPT Perpustakaan Universitas Negeri Makassar. FAQ dan informasi layanan perpustakaan. https://lib.unm.ac.id/

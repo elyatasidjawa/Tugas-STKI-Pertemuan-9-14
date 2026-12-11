@@ -1,0 +1,532 @@
+[
+    {
+        "id": "Q01",
+        "question": "Berapa jumlah SKS minimal untuk mengikuti KKN di UNM?",
+        "target_source": "D10_Panduan_Kuliah_Kerja_Nyata_UNM.txt",
+        "target_found_in_top5": true,
+        "results": [
+            {
+                "rank": 1,
+                "chunk_id": "D10_Panduan_Kuliah_Kerja_Nyata_UNM_chunk_5",
+                "source": "D10_Panduan_Kuliah_Kerja_Nyata_UNM.txt",
+                "chunk_index": 5,
+                "rrf_score": 0.03278688524590164,
+                "rerank_score": 6.178311347961426,
+                "text": "tudi (KRS) dan mengambil mata kuliah KKN untuk KKN Reguler.\n4. Telah mengisi KRS dan mengambil mata kuliah KKN serta PPL untuk KKN PPL Terpadu.\n5. Mendaftarkan diri melalui laman registrasi KKN UNM.\n6. Mengunduh dan mengisi formulir biodata peserta, surat persetujuan jurusan atau program studi, serta surat pernyataan.\n7. Telah menempuh minimal 110 SKS untuk KKN Reguler dan 120 SKS untuk KKN PPL Terpadu.\n8. Tidak sedang menempuh kegiatan akademik lain yang tidak diperbolehkan sesuai ketentuan KKN"
+            },
+            {
+                "rank": 2,
+                "chunk_id": "D02_Pedoman_Semester_Antara_UNM_2026_chunk_21",
+                "source": "D02_Pedoman_Semester_Antara_UNM_2026.txt",
+                "chunk_index": 21,
+                "rrf_score": 0.029116045245077504,
+                "rerank_score": 1.9628918170928955,
+                "text": "MK non tatap muka (Praktikum, \nPLP/PKL, KKA/KKN, Magang, dan skripsi). \nc. MK yang diprogramkan adalah MK pengulangan, kecuali bagi yang \nmemiliki IPK minimal 3,51 dapat memprogram MK baru. \nd. MK yang diprogramkan oleh mahasiswa maksimal 9 SKS. \n\n\n--- HALAMAN 6 ---\nPedoman Pelaksanaan Semester Antara Tahun 2026 | 3 \n \ne. Jumlah mahasiswa dalam satu kelas per mata kuliah berada pada interval \n8-20 orang.  Dalam hal jumlah peserta melebihi interval tersebut, dapat \ndibuka kelas paralel baru. Ilus"
+            },
+            {
+                "rank": 3,
+                "chunk_id": "D01_Peraturan_Akademik_UNM_2025_chunk_94",
+                "source": "D01_Peraturan_Akademik_UNM_2025.txt",
+                "chunk_index": 94,
+                "rrf_score": 0.015384615384615385,
+                "rerank_score": 1.5441551208496094,
+                "text": "yaratan administrasi lainnya. \n\n--- HALAMAN 19 ---\n19  \n(3) Mahasiswa pindahan mengikuti perkuliahan di UNM hingga dinyatakan \nlulus sekurang-kurangnya tiga semester dengan beban studi minimal 40 \nSKS untuk program sarjana dan satu  semester  untuk program magister \ndan doktor. \n(4) Masa studi mahasiswa pindahan dari perguruan tinggi lain dihitung \nmulai pada saat pendaftaran pertama pada perguruan tinggi asalnya. \n(5) Dalam kondisi tertentu yang bersifat darurat UNM dapat menerima \nmahasiswa pi"
+            },
+            {
+                "rank": 4,
+                "chunk_id": "D02_Pedoman_Semester_Antara_UNM_2026_chunk_13",
+                "source": "D02_Pedoman_Semester_Antara_UNM_2026.txt",
+                "chunk_index": 13,
+                "rrf_score": 0.02638888888888889,
+                "rerank_score": 0.957526445388794,
+                "text": "ng dari 3,51. \nSemester Antara dapat juga dimanfaatkan oleh mahasiswa yang sisa matakuliahnya \ntidak lebih dari sembilan SKS yang belum dilulusi, serta oleh mahasiswa yang \nterancam Drop Out (DO) karena masih adanya beberapa Mata Kuliah (MK) atau \nbeberapa SKS yang belum dilulusi. Pertimbangan itu mendasari sehingga pihak \nUniversitas Negeri Makassar memandang perlu membuka kesempatan bagi \nmahasiswa untuk mengikuti SA. \n \nAgar pelaksanaan SA di lingkungan UNM berlangsung dalam koridor \nakademik"
+            },
+            {
+                "rank": 5,
+                "chunk_id": "D01_Peraturan_Akademik_UNM_2025_chunk_160",
+                "source": "D01_Peraturan_Akademik_UNM_2025.txt",
+                "chunk_index": 160,
+                "rrf_score": 0.015873015873015872,
+                "rerank_score": 0.2363181710243225,
+                "text": "gas akhir yang dapat berbentuk skripsi. \n(4) Mahasiswa pada program magister wajib diberikan  tugas  akhir  dalam  \nbentuk  tesis. \n(5) Mahasiswa pada  program  doktor wajib diberikan  tugas  akhir  dalam  \nbentuk  disertasi. \n(6) Mahasiswa dapat mengikuti ujian tugas akhir telah melulusi \nminimal: \na. 104 sks untuk program diploma tiga; \nb. 138 sks untuk program sarjana/sarjana terapan; \nc. 39 sks untuk program magister; dan \nd. 44 sks untuk program doktor. \n(7) Tugas akhir bebas dari segala be"
+            }
+        ]
+    },
+    {
+        "id": "Q02",
+        "question": "Bagaimana cara mengajukan KRS dan mendapatkan persetujuan dosen penasihat akademik?",
+        "target_source": "D16_Panduan_SIAKAD_UNM.txt",
+        "target_found_in_top5": true,
+        "results": [
+            {
+                "rank": 1,
+                "chunk_id": "D16_Panduan_SIAKAD_UNM_chunk_6",
+                "source": "D16_Panduan_SIAKAD_UNM.txt",
+                "chunk_index": 6,
+                "rrf_score": 0.015384615384615385,
+                "rerank_score": 2.276902914047241,
+                "text": "dalam sistem akademik universitas.\n\n## 7. Cara Melakukan KRS Online\n\nPengisian KRS melalui SIAKAD UNM dilakukan dengan langkah berikut:\n\n1. Mahasiswa login ke SIAKAD UNM menggunakan akun yang telah terdaftar.\n2. Mahasiswa memilih menu KRS.\n3. Mahasiswa memilih mata kuliah yang ditawarkan sesuai semester dan program studi.\n4. Mahasiswa memeriksa kembali mata kuliah yang dipilih.\n5. KRS dikirim untuk proses verifikasi oleh dosen Penasihat Akademik (PA).\n6. KRS dianggap final setelah memperoleh pe"
+            },
+            {
+                "rank": 2,
+                "chunk_id": "D16_Panduan_SIAKAD_UNM_chunk_7",
+                "source": "D16_Panduan_SIAKAD_UNM.txt",
+                "chunk_index": 7,
+                "rrf_score": 0.015625,
+                "rerank_score": 2.023956060409546,
+                "text": "uk proses verifikasi oleh dosen Penasihat Akademik (PA).\n6. KRS dianggap final setelah memperoleh persetujuan dosen PA.\n\nMahasiswa perlu berkonsultasi dengan dosen PA sebelum melakukan pengisian KRS sesuai ketentuan akademik universitas.\n\n## 8. Monitoring Nilai Akademik\n\nSIAKAD UNM menyediakan fitur monitoring nilai yang memungkinkan mahasiswa melihat hasil akademik selama mengikuti perkuliahan.\n\nMahasiswa dapat menggunakan fitur tersebut untuk memantau perkembangan akademik dan mengevaluasi has"
+            },
+            {
+                "rank": 3,
+                "chunk_id": "D16_Panduan_SIAKAD_UNM_chunk_10",
+                "source": "D16_Panduan_SIAKAD_UNM.txt",
+                "chunk_index": 10,
+                "rrf_score": 0.01639344262295082,
+                "rerank_score": 1.7778421640396118,
+                "text": "Bagaimana cara melakukan KRS di SIAKAD?\n\nMahasiswa login ke SIAKAD, memilih menu KRS, kemudian memilih mata kuliah sesuai semester dan program studi. KRS harus diverifikasi oleh dosen PA sebelum dianggap final.\n\n### Apakah KRS langsung final setelah dipilih?\n\nTidak. KRS perlu melalui proses verifikasi dan persetujuan dosen PA.\n\n### Apakah SIAKAD mendukung program Kampus Berdampak?\n\nYa. SIAKAD menyediakan modul untuk pendaftaran, monitoring kegiatan, dan konversi nilai Kampus Berdampak ke mata k"
+            },
+            {
+                "rank": 4,
+                "chunk_id": "D04_Sistem_Informasi_Akademik_UNM_chunk_3",
+                "source": "D04_Sistem_Informasi_Akademik_UNM.txt",
+                "chunk_index": 3,
+                "rrf_score": 0.015873015873015872,
+                "rerank_score": 1.1575970649719238,
+                "text": "ses SIAKAD UNM?\n\nSIAKAD UNM dapat diakses melalui website dengan menggunakan akun Google. Setiap pengguna akan memiliki hak akses sesuai dengan perannya, seperti mahasiswa, dosen, dan admin.\n\n2. Bagaimana cara melakukan KRS di SIAKAD?\n\nMahasiswa dapat melakukan KRS dengan login ke SIAKAD, memilih menu KRS, kemudian memilih mata kuliah yang ditawarkan sesuai dengan semester dan program studi. Setelah itu, KRS harus diverifikasi oleh dosen Pembimbing Akademik (PA) sebelum dianggap final.\n\n3. Bagai"
+            },
+            {
+                "rank": 5,
+                "chunk_id": "D13_Pedoman_Penulisan_Tugas_Akhir_UNM_2025_chunk_8",
+                "source": "D13_Pedoman_Penulisan_Tugas_Akhir_UNM_2025.txt",
+                "chunk_index": 8,
+                "rrf_score": 0.03047794966520434,
+                "rerank_score": -0.34583789110183716,
+                "text": "4. Judul yang disetujui Penasihat Akademik diajukan kepada Ketua Jurusan atau Program Studi untuk diverifikasi.\n5. Judul yang lolos verifikasi diberikan persetujuan dan calon pembimbing oleh jurusan atau program studi.\n6. Penetapan judul dan pembimbing skripsi dilakukan melalui Surat Keputusan Dekan berdasarkan persetujuan Ketua Jurusan atau Program Studi dan calon pembimbing.\n\nPembimbing skripsi terdiri atas pembimbing utama dan pembimbing pendamping. Pembimbing utama memiliki bidang keahlian y"
+            }
+        ]
+    },
+    {
+        "id": "Q03",
+        "question": "Apa saja persyaratan mahasiswa untuk mengikuti wisuda di UNM?",
+        "target_source": "D14_Panduan_Yudisium_dan_Wisuda_UNM.txt",
+        "target_found_in_top5": true,
+        "results": [
+            {
+                "rank": 1,
+                "chunk_id": "D14_Panduan_Yudisium_dan_Wisuda_UNM_chunk_9",
+                "source": "D14_Panduan_Yudisium_dan_Wisuda_UNM.txt",
+                "chunk_index": 9,
+                "rrf_score": 0.015625,
+                "rerank_score": 6.892805576324463,
+                "text": "Mahasiswa yang telah dinyatakan lulus yudisium wajib mengikuti wisuda.\n- Jadwal wisuda dapat diselenggarakan lebih dari satu kali dalam satu tahun akademik.\n- Persyaratan administrasi mengikuti ketentuan universitas dan fakultas.\n\n## 8. Informasi Wisuda dan Alumni\n\nInformasi mengenai pendaftaran wisuda, jadwal pelaksanaan, dan persyaratan administrasi dapat diperoleh melalui:\n\nWebsite Universitas Negeri Makassar:\nhttps://unm.ac.id/\n\nProsedur Pendaftaran Ujian Akhir dan Wisuda:\nhttps://unm.ac.id"
+            },
+            {
+                "rank": 2,
+                "chunk_id": "D07_Panduan_Layanan_Kemahasiswaan_UNM_chunk_5",
+                "source": "D07_Panduan_Layanan_Kemahasiswaan_UNM.txt",
+                "chunk_index": 5,
+                "rrf_score": 0.028693528693528692,
+                "rerank_score": 5.814433574676514,
+                "text": "arkan Peraturan Kemahasiswaan UNM, mahasiswa dapat memperoleh beasiswa apabila memenuhi persyaratan yang ditetapkan.\n\nPersyaratan umum yang tercantum meliputi:\n\n- Terdaftar dan aktif mengikuti kegiatan akademik.\n- Kondisi ekonomi orang tua atau wali memenuhi persyaratan beasiswa yang bersangkutan.\n- Memiliki prestasi akademik sesuai persyaratan pemberi beasiswa.\n- Tidak menerima beasiswa atau tunjangan sejenis dari lembaga lain.\n- Berkelakuan baik.\n- Sehat jasmani dan rohani.\n- Bukan pegawai neg"
+            },
+            {
+                "rank": 3,
+                "chunk_id": "D14_Panduan_Yudisium_dan_Wisuda_UNM_chunk_8",
+                "source": "D14_Panduan_Yudisium_dan_Wisuda_UNM.txt",
+                "chunk_index": 8,
+                "rrf_score": 0.01639344262295082,
+                "rerank_score": 5.781513690948486,
+                "text": "an informasi mengenai berbagai layanan akademik dan administrasi, termasuk layanan mahasiswa dan alumni.\n\n## 7. Ketentuan Yudisium dan Wisuda\n\nBeberapa ketentuan umum mengenai yudisium dan wisuda di UNM adalah:\n\n- Mahasiswa harus memenuhi persyaratan akademik sebelum dinyatakan lulus.\n- Yudisium menjadi proses penetapan kelulusan mahasiswa.\n- Wisuda menjadi proses pengukuhan kelulusan mahasiswa.\n- Mahasiswa yang telah dinyatakan lulus yudisium wajib mengikuti wisuda.\n- Jadwal wisuda dapat disele"
+            },
+            {
+                "rank": 4,
+                "chunk_id": "D14_Panduan_Yudisium_dan_Wisuda_UNM_chunk_6",
+                "source": "D14_Panduan_Yudisium_dan_Wisuda_UNM.txt",
+                "chunk_index": 6,
+                "rrf_score": 0.015873015873015872,
+                "rerank_score": 5.759385585784912,
+                "text": "bukti berita acara yudisium.\n\nProses pendaftaran wisuda meliputi:\n\n1. Mahasiswa menyelesaikan proses yudisium.\n2. Mahasiswa memperoleh berita acara yudisium.\n3. Mahasiswa melakukan finalisasi administrasi akademik di bagian akademik universitas.\n4. Mahasiswa mendaftarkan diri untuk mengikuti wisuda secara daring melalui sistem registrasi UNM.\n5. Mahasiswa mengikuti pengumuman dan ketentuan pelaksanaan wisuda sesuai periode yang ditetapkan universitas.\n\nPendaftaran wisuda mengikuti jadwal dan pe"
+            },
+            {
+                "rank": 5,
+                "chunk_id": "D14_Panduan_Yudisium_dan_Wisuda_UNM_chunk_7",
+                "source": "D14_Panduan_Yudisium_dan_Wisuda_UNM.txt",
+                "chunk_index": 7,
+                "rrf_score": 0.016129032258064516,
+                "rerank_score": 4.2053542137146,
+                "text": "anaan wisuda sesuai periode yang ditetapkan universitas.\n\nPendaftaran wisuda mengikuti jadwal dan persyaratan yang diumumkan oleh Universitas Negeri Makassar.\n\n## 6. Layanan Wisuda di UNM\n\nUniversitas Negeri Makassar menyediakan standar pelayanan publik untuk layanan wisuda mahasiswa.\n\nInformasi mengenai layanan wisuda dapat diakses melalui Unit Layanan Terpadu UNM.\n\nUnit Layanan Terpadu menyediakan informasi mengenai berbagai layanan akademik dan administrasi, termasuk layanan mahasiswa dan alu"
+            }
+        ]
+    },
+    {
+        "id": "Q04",
+        "question": "Berapa maksimal jumlah SKS yang dapat diprogramkan mahasiswa pada Semester Antara UNM?",
+        "target_source": "D02_Pedoman_Semester_Antara_UNM_2026.txt",
+        "target_found_in_top5": true,
+        "results": [
+            {
+                "rank": 1,
+                "chunk_id": "D02_Pedoman_Semester_Antara_UNM_2026_chunk_21",
+                "source": "D02_Pedoman_Semester_Antara_UNM_2026.txt",
+                "chunk_index": 21,
+                "rrf_score": 0.01639344262295082,
+                "rerank_score": 6.285328388214111,
+                "text": "MK non tatap muka (Praktikum, \nPLP/PKL, KKA/KKN, Magang, dan skripsi). \nc. MK yang diprogramkan adalah MK pengulangan, kecuali bagi yang \nmemiliki IPK minimal 3,51 dapat memprogram MK baru. \nd. MK yang diprogramkan oleh mahasiswa maksimal 9 SKS. \n\n\n--- HALAMAN 6 ---\nPedoman Pelaksanaan Semester Antara Tahun 2026 | 3 \n \ne. Jumlah mahasiswa dalam satu kelas per mata kuliah berada pada interval \n8-20 orang.  Dalam hal jumlah peserta melebihi interval tersebut, dapat \ndibuka kelas paralel baru. Ilus"
+            },
+            {
+                "rank": 2,
+                "chunk_id": "D02_Pedoman_Semester_Antara_UNM_2026_chunk_13",
+                "source": "D02_Pedoman_Semester_Antara_UNM_2026.txt",
+                "chunk_index": 13,
+                "rrf_score": 0.028949545078577336,
+                "rerank_score": 5.373518466949463,
+                "text": "ng dari 3,51. \nSemester Antara dapat juga dimanfaatkan oleh mahasiswa yang sisa matakuliahnya \ntidak lebih dari sembilan SKS yang belum dilulusi, serta oleh mahasiswa yang \nterancam Drop Out (DO) karena masih adanya beberapa Mata Kuliah (MK) atau \nbeberapa SKS yang belum dilulusi. Pertimbangan itu mendasari sehingga pihak \nUniversitas Negeri Makassar memandang perlu membuka kesempatan bagi \nmahasiswa untuk mengikuti SA. \n \nAgar pelaksanaan SA di lingkungan UNM berlangsung dalam koridor \nakademik"
+            },
+            {
+                "rank": 3,
+                "chunk_id": "D01_Peraturan_Akademik_UNM_2025_chunk_101",
+                "source": "D01_Peraturan_Akademik_UNM_2025.txt",
+                "chunk_index": 101,
+                "rrf_score": 0.029910714285714284,
+                "rerank_score": 3.2312369346618652,
+                "text": "gistrasi Akademik \nPasal 19 \n(1) Pada semester I dan II, mahasiswa program diploma tiga, sarjana terapan \ndan sarjana memprogramkan paling banyak 20 SKS.  \n(2) Setiap mata kuliah tatap muka hanya dapat dilaksanakan apabila \ndiprogramkan oleh sekurang-kurangnya 5 (lima) orang mahasiswa, \nkecuali dengan pertimbangan khusus oleh dekan/direktur. \n(3) Beban belajar yang dapat diprogramkan setiap semester oleh mahasiswa \nmenyesuaikan IPS terakhir dengan status aktif setelah melalui dua \nsemester perta"
+            },
+            {
+                "rank": 4,
+                "chunk_id": "D01_Peraturan_Akademik_UNM_2025_chunk_102",
+                "source": "D01_Peraturan_Akademik_UNM_2025.txt",
+                "chunk_index": 102,
+                "rrf_score": 0.028665028665028666,
+                "rerank_score": 2.138781785964966,
+                "text": "er oleh mahasiswa \nmenyesuaikan IPS terakhir dengan status aktif setelah melalui dua \nsemester pertama untuk mahasiswa program diploma/sarjana  dengan \nketentuan sebagai berikut: \na. IPS 3,51 - 4,00 maksimum   = 24 SKS \nb. IPS 2,76 - 3,50 maksimum   = 22 SKS \nc. IPS 2,00 - 2,75 maksimum   = 20 SKS \nd. IPS < 2,00 maksimum          = 16 SKS \n(4) Beban belajar yang dapat diprogramkan tiap semester oleh mahasiswa \nPPs diatur berdasarkan sistem paket. \n(5) Rencana studi mahasiswa tiap semester disusu"
+            },
+            {
+                "rank": 5,
+                "chunk_id": "D01_Peraturan_Akademik_UNM_2025_chunk_94",
+                "source": "D01_Peraturan_Akademik_UNM_2025.txt",
+                "chunk_index": 94,
+                "rrf_score": 0.01639344262295082,
+                "rerank_score": 2.117079973220825,
+                "text": "yaratan administrasi lainnya. \n\n--- HALAMAN 19 ---\n19  \n(3) Mahasiswa pindahan mengikuti perkuliahan di UNM hingga dinyatakan \nlulus sekurang-kurangnya tiga semester dengan beban studi minimal 40 \nSKS untuk program sarjana dan satu  semester  untuk program magister \ndan doktor. \n(4) Masa studi mahasiswa pindahan dari perguruan tinggi lain dihitung \nmulai pada saat pendaftaran pertama pada perguruan tinggi asalnya. \n(5) Dalam kondisi tertentu yang bersifat darurat UNM dapat menerima \nmahasiswa pi"
+            }
+        ]
+    },
+    {
+        "id": "Q05",
+        "question": "Apa persyaratan akademik mahasiswa untuk mengikuti seminar hasil skripsi di UNM?",
+        "target_source": "D13_Pedoman_Penulisan_Tugas_Akhir_UNM_2025.txt",
+        "target_found_in_top5": true,
+        "results": [
+            {
+                "rank": 1,
+                "chunk_id": "D13_Pedoman_Penulisan_Tugas_Akhir_UNM_2025_chunk_10",
+                "source": "D13_Pedoman_Penulisan_Tugas_Akhir_UNM_2025.txt",
+                "chunk_index": 10,
+                "rrf_score": 0.0304147465437788,
+                "rerank_score": 10.3804349899292,
+                "text": "pembimbing dan penguji memberikan saran serta evaluasi terhadap proposal.\n\nSeminar proposal dapat dilaksanakan apabila memenuhi ketentuan kehadiran pembimbing dan penguji sesuai pedoman.\n\n## 6. Seminar Hasil Penelitian\n\nSeminar hasil merupakan tahapan akademik setelah mahasiswa melaksanakan penelitian dan menyusun hasil penelitian.\n\nPersyaratan seminar hasil skripsi meliputi:\n\n- Terdaftar sebagai mahasiswa aktif UNM.\n- Menyerahkan KHS terakhir, transkrip nilai sementara, dan bukti pembayaran UK"
+            },
+            {
+                "rank": 2,
+                "chunk_id": "D13_Pedoman_Penulisan_Tugas_Akhir_UNM_2025_chunk_11",
+                "source": "D13_Pedoman_Penulisan_Tugas_Akhir_UNM_2025.txt",
+                "chunk_index": 11,
+                "rrf_score": 0.031009615384615385,
+                "rerank_score": 10.029437065124512,
+                "text": "mahasiswa aktif UNM.\n- Menyerahkan KHS terakhir, transkrip nilai sementara, dan bukti pembayaran UKT atau SPP.\n- Telah memprogram mata kuliah skripsi pada semester berjalan.\n- Menyerahkan bukti lembar bimbingan minimal delapan kali.\n- Menyampaikan undangan seminar hasil kepada pembimbing dan penguji minimal tiga hari sebelum pelaksanaan.\n- Menyerahkan naskah skripsi dalam bentuk hardcopy sebanyak lima eksemplar atau softcopy atas izin pembimbing.\n\nPersyaratan akademik seminar hasil skripsi meli"
+            },
+            {
+                "rank": 3,
+                "chunk_id": "D13_Pedoman_Penulisan_Tugas_Akhir_UNM_2025_chunk_4",
+                "source": "D13_Pedoman_Penulisan_Tugas_Akhir_UNM_2025.txt",
+                "chunk_index": 4,
+                "rrf_score": 0.028850145288501453,
+                "rerank_score": 10.024073600769043,
+                "text": "k.\n\n### 3.1 Persyaratan Administratif\n\nPersyaratan administratif seminar proposal skripsi meliputi:\n\n- Terdaftar sebagai mahasiswa aktif UNM pada semester berjalan dan dibuktikan dengan KRS.\n- Mengisi formulir pengajuan proposal tugas akhir yang telah ditandatangani mahasiswa dan dosen pembimbing.\n- Menyerahkan fotokopi Kartu Hasil Studi (KHS) terakhir.\n- Menyerahkan transkrip nilai sementara yang telah dilegalisasi oleh program studi atau jurusan.\n- Menyerahkan bukti pembayaran UKT atau SPP sem"
+            },
+            {
+                "rank": 4,
+                "chunk_id": "D13_Pedoman_Penulisan_Tugas_Akhir_UNM_2025_chunk_12",
+                "source": "D13_Pedoman_Penulisan_Tugas_Akhir_UNM_2025.txt",
+                "chunk_index": 12,
+                "rrf_score": 0.015873015873015872,
+                "rerank_score": 7.7361040115356445,
+                "text": "lima eksemplar atau softcopy atas izin pembimbing.\n\nPersyaratan akademik seminar hasil skripsi meliputi:\n\n- Telah melulusi seluruh mata kuliah wajib dengan minimal 138 SKS.\n- Naskah skripsi telah disetujui oleh seluruh pembimbing.\n\n## 7. Ujian Akhir Tugas Akhir\n\nMahasiswa yang telah menyelesaikan laporan tugas akhir dan memperoleh persetujuan dosen pembimbing dapat mendaftarkan diri untuk mengikuti ujian akhir.\n\nPersyaratan administrasi ujian akhir skripsi meliputi:\n\n- Mengajukan pendaftaran uj"
+            },
+            {
+                "rank": 5,
+                "chunk_id": "D13_Pedoman_Penulisan_Tugas_Akhir_UNM_2025_chunk_6",
+                "source": "D13_Pedoman_Penulisan_Tugas_Akhir_UNM_2025.txt",
+                "chunk_index": 6,
+                "rrf_score": 0.015384615384615385,
+                "rerank_score": 6.2535929679870605,
+                "text": "tiga hari sebelum pelaksanaan.\n\n### 3.2 Persyaratan Akademik\n\nPersyaratan akademik seminar proposal skripsi meliputi:\n\n- Naskah proposal penelitian telah lengkap.\n- Topik penelitian relevan dengan bidang ilmu program studi.\n- Proposal telah disetujui oleh pembimbing untuk diajukan ke seminar.\n- Format penulisan sesuai pedoman akademik atau program studi.\n- Hasil pemeriksaan plagiarisme memiliki tingkat kemiripan maksimal 15%.\n\n## 4. Prosedur Pengajuan Judul Skripsi\n\nMahasiswa yang akan menyusun"
+            }
+        ]
+    },
+    {
+        "id": "Q06",
+        "question": "Bagaimana cara mengakses Sistem Informasi Akademik UNM dan apa saja kegunaannya?",
+        "target_source": "D04_Sistem_Informasi_Akademik_UNM.txt",
+        "target_found_in_top5": true,
+        "results": [
+            {
+                "rank": 1,
+                "chunk_id": "D16_Panduan_SIAKAD_UNM_chunk_5",
+                "source": "D16_Panduan_SIAKAD_UNM.txt",
+                "chunk_index": 5,
+                "rrf_score": 0.03149801587301587,
+                "rerank_score": 6.240876197814941,
+                "text": "ngelolaan wisuda.\n- Pelaporan data ke Pangkalan Data Pendidikan Tinggi (PDDikti).\n\n## 6. Cara Mengakses SIAKAD UNM\n\nSIAKAD UNM dapat diakses melalui website resmi dengan menggunakan akun Google.\n\nSetiap pengguna memperoleh hak akses sesuai perannya dalam sistem, seperti mahasiswa, dosen, dan administrator.\n\nPengguna perlu memastikan bahwa akun yang digunakan sesuai dengan akun yang telah terdaftar dalam sistem akademik universitas.\n\n## 7. Cara Melakukan KRS Online\n\nPengisian KRS melalui SIAKAD U"
+            },
+            {
+                "rank": 2,
+                "chunk_id": "D04_Sistem_Informasi_Akademik_UNM_chunk_2",
+                "source": "D04_Sistem_Informasi_Akademik_UNM.txt",
+                "chunk_index": 2,
+                "rrf_score": 0.01639344262295082,
+                "rerank_score": 5.614645481109619,
+                "text": "ilai, bimbingan akademik, dan pelaporan kegiatan akademik.\n\nModul Operator\n\nModul operator menyediakan layanan pengelolaan data master, manajemen pengguna, konfigurasi sistem, dan integrasi dengan Feeder DIKTI.\n\nModul BAAK\n\nModul BAAK menyediakan layanan administrasi akademik terpusat, pengelolaan registrasi, yudisium, wisuda, dan pelaporan PDDikti.\n\nPertanyaan Umum (FAQ)\n\n1. Bagaimana cara mengakses SIAKAD UNM?\n\nSIAKAD UNM dapat diakses melalui website dengan menggunakan akun Google. Setiap pen"
+            },
+            {
+                "rank": 3,
+                "chunk_id": "D04_Sistem_Informasi_Akademik_UNM_chunk_3",
+                "source": "D04_Sistem_Informasi_Akademik_UNM.txt",
+                "chunk_index": 3,
+                "rrf_score": 0.015151515151515152,
+                "rerank_score": 4.815540790557861,
+                "text": "ses SIAKAD UNM?\n\nSIAKAD UNM dapat diakses melalui website dengan menggunakan akun Google. Setiap pengguna akan memiliki hak akses sesuai dengan perannya, seperti mahasiswa, dosen, dan admin.\n\n2. Bagaimana cara melakukan KRS di SIAKAD?\n\nMahasiswa dapat melakukan KRS dengan login ke SIAKAD, memilih menu KRS, kemudian memilih mata kuliah yang ditawarkan sesuai dengan semester dan program studi. Setelah itu, KRS harus diverifikasi oleh dosen Pembimbing Akademik (PA) sebelum dianggap final.\n\n3. Bagai"
+            },
+            {
+                "rank": 4,
+                "chunk_id": "D16_Panduan_SIAKAD_UNM_chunk_1",
+                "source": "D16_Panduan_SIAKAD_UNM.txt",
+                "chunk_index": 1,
+                "rrf_score": 0.02819138376017471,
+                "rerank_score": 4.306944370269775,
+                "text": "# D16 - Panduan Sistem Informasi Akademik Universitas Negeri Makassar\n\n## 1. Pengertian SIAKAD UNM\n\nSistem Informasi Akademik (SIAKAD) Universitas Negeri Makassar merupakan sistem informasi terintegrasi yang digunakan untuk mendukung pengelolaan kegiatan akademik mahasiswa, dosen, operator, dan bagian administrasi akademik universitas.\n\nSIAKAD UNM menyediakan berbagai modul yang mencakup pengelolaan akademik sesuai dengan peran pengguna.\n\nWebsite SIAKAD UNM:\nhttps://academia.unm.ac.id/v1/\n\n## 2."
+            },
+            {
+                "rank": 5,
+                "chunk_id": "D16_Panduan_SIAKAD_UNM_chunk_9",
+                "source": "D16_Panduan_SIAKAD_UNM.txt",
+                "chunk_index": 9,
+                "rrf_score": 0.03225806451612903,
+                "rerank_score": 4.070377826690674,
+                "text": "si nilai kegiatan ke mata kuliah yang disetarakan.\n\nMahasiswa dapat mendaftar program Kampus Berdampak dari program kementerian maupun program mandiri universitas sesuai ketentuan yang berlaku.\n\n## 10. FAQ SIAKAD UNM\n\n### Bagaimana cara mengakses SIAKAD UNM?\n\nSIAKAD dapat diakses melalui website resmi dengan menggunakan akun Google. Hak akses pengguna disesuaikan dengan perannya dalam sistem.\n\n### Bagaimana cara melakukan KRS di SIAKAD?\n\nMahasiswa login ke SIAKAD, memilih menu KRS, kemudian memi"
+            }
+        ]
+    },
+    {
+        "id": "Q07",
+        "question": "Bagaimana prosedur penerimaan mahasiswa baru di UNM?",
+        "target_source": "D03_Penerimaan_Mahasiswa_Baru_UNM_2026.txt",
+        "target_found_in_top5": true,
+        "results": [
+            {
+                "rank": 1,
+                "chunk_id": "D01_Peraturan_Akademik_UNM_2025_chunk_76",
+                "source": "D01_Peraturan_Akademik_UNM_2025.txt",
+                "chunk_index": 76,
+                "rrf_score": 0.014925373134328358,
+                "rerank_score": 6.657893180847168,
+                "text": "ram kerja sama \n(5) Mekanisme penerimaan mahasiswa baru reguler selanjutnya diatur \ndengan Keputusan Rektor. \n \nPasal 9 \n(1) Pelamar dapat diterima sebagai mahasiswa program magister dengan \npersyaratan berijazah sarjana dengan IPK minimal 3,00 dari program \nstudi terakreditasi yang diakui oleh Kementerian. \n(2) Lulusan program magister UNM dapat diterima pada program magister \nbidang studi yang tidak sebidang melalui konversi mata kuliah. \n(3) Penerimaan lulusan program magister untuk mengikuti"
+            },
+            {
+                "rank": 2,
+                "chunk_id": "D01_Peraturan_Akademik_UNM_2025_chunk_74",
+                "source": "D01_Peraturan_Akademik_UNM_2025.txt",
+                "chunk_index": 74,
+                "rrf_score": 0.02976190476190476,
+                "rerank_score": 4.131555080413818,
+                "text": "an oleh internal fakultas maupun oleh \nuniversitas secara keseluruhan. \n(5) Rektor menetapkan daya tampung masing-masing program studi dengan \nmemperhatikan rencana daya tampung yang diusulkan oleh Dekan. \n \n \n \n \n\n--- HALAMAN 15 ---\n15  \nBagian Kedua \nPenerimaan Mahasiswa Baru \n \nPasal 8 \n(1) Penerimaan mahasiswa baru reguler dapat dilakukan tiap semester. \n(2) Penerimaan mahasiswa baru reguler program diploma tiga, sarjana, dan \nsarjana  terapan UNM dilaksanakan melalui Jalur Seleksi Nasional"
+            },
+            {
+                "rank": 3,
+                "chunk_id": "D01_Peraturan_Akademik_UNM_2025_chunk_75",
+                "source": "D01_Peraturan_Akademik_UNM_2025.txt",
+                "chunk_index": 75,
+                "rrf_score": 0.030834914611005692,
+                "rerank_score": 3.644706964492798,
+                "text": "rogram diploma tiga, sarjana, dan \nsarjana  terapan UNM dilaksanakan melalui Jalur Seleksi Nasional \nBerdasarkan Prestasi, Seleksi Nasional Berdasarkan  Tes, Seleksi Mandiri \nyang disebut sebagai jalur mandiri. \n(3) Penerimaan Mahasiswa baru program profesi disesuaikan ketentuan \nyang berlaku. \n(4) Penerimaan mahasiswa baru reguler Program Pascasarjana melalui Jalur \nTes, Jalur Bebas Tes, dan Program kerja sama \n(5) Mekanisme penerimaan mahasiswa baru reguler selanjutnya diatur \ndengan Keputusan"
+            },
+            {
+                "rank": 4,
+                "chunk_id": "D03_Penerimaan_Mahasiswa_Baru_UNM_2026_chunk_1",
+                "source": "D03_Penerimaan_Mahasiswa_Baru_UNM_2026.txt",
+                "chunk_index": 1,
+                "rrf_score": 0.029083245521601686,
+                "rerank_score": 3.4072659015655518,
+                "text": "Seleksi Program Sarjana dan Sarjana Terapan Reguler\nUNM membuka Penerimaan Mahasiswa Baru Program Sarjana dan Sarjana Terapan tahun akademik 2026/2027 untuk pendaftar dari lulusan SMA/MA/SMK/sederajat tahun ijazah 2024, 2025, dan 2026. Penerimaan Mahasiswa Baru Program Sarjana dan Sarjana Terapan terdiri dari 3 jalur, yaitu:\n\nSeleksi Nasional Berdasarkan Prestasi (SNBP);\nSeleksi Nasional Berdasarkan Tes (SNBT); dan\nSeleksi Mandiri\nJadwal Penting\n●●●\nSeleksi Nasional Berdasarkan Prestasi (SNBP)"
+            },
+            {
+                "rank": 5,
+                "chunk_id": "D01_Peraturan_Akademik_UNM_2025_chunk_72",
+                "source": "D01_Peraturan_Akademik_UNM_2025.txt",
+                "chunk_index": 72,
+                "rrf_score": 0.015625,
+                "rerank_score": 2.431835889816284,
+                "text": "dapat persetujuan dari Senat UNM. \n \nBAB IV \nPENERIMAAN DAN PERPINDAHAN MAHASISWA \n \nBagian Kesatu  \nDaya Tampung \n \nPasal 7 \n(1) Sebelum pelaksanaan pengumuman penerimaan mahasiswa baru, \nfakultas membuat rencana daya tampung mahasiswa baru dengan \nmempertimbangkan mutu, sarana, prasarana, dan sumber daya manusia \nyang tersedia. \n(2) Daya tampung pada setiap program studi ditetapkan dalam Keputusan \nRektor dengan memperhatikan kemampuan sarana, prasarana, dan \nsumber daya manusia yang dimiliki."
+            }
+        ]
+    },
+    {
+        "id": "Q08",
+        "question": "Apa saja layanan yang dapat dimanfaatkan mahasiswa di perpustakaan UNM?",
+        "target_source": "D06_Panduan_Layanan_Perpustakaan_UNM.txt",
+        "target_found_in_top5": false,
+        "results": [
+            {
+                "rank": 1,
+                "chunk_id": "D18_Panduan_Layanan_Bimbingan_dan_Konseling_UNM_chunk_7",
+                "source": "D18_Panduan_Layanan_Bimbingan_dan_Konseling_UNM.txt",
+                "chunk_index": 7,
+                "rrf_score": 0.029386529386529386,
+                "rerank_score": 3.5100491046905518,
+                "text": "LBK UNM menyediakan layanan bimbingan dan konseling dalam beberapa bentuk, antara lain:\n\n- Konseling individual, yaitu pelayanan yang diberikan kepada individu mahasiswa.\n- Konseling kelompok, yaitu pelayanan yang diberikan kepada kelompok mahasiswa dengan kebutuhan tertentu.\n- Layanan pengembangan diri.\n- Asesmen psikologis.\n- Layanan informasi dan edukasi konseling.\n- Dukungan terhadap permasalahan akademik, karier, dan permasalahan umum.\n\nMahasiswa dapat memilih layanan sesuai kebutuhan dan p"
+            },
+            {
+                "rank": 2,
+                "chunk_id": "D18_Panduan_Layanan_Bimbingan_dan_Konseling_UNM_chunk_12",
+                "source": "D18_Panduan_Layanan_Bimbingan_dan_Konseling_UNM.txt",
+                "chunk_index": 12,
+                "rrf_score": 0.01639344262295082,
+                "rerank_score": 3.4530630111694336,
+                "text": "akultas Ilmu Pendidikan UNM juga menyediakan informasi layanan bimbingan dan konseling mahasiswa.\n\nLayanan fakultas mencakup:\n- Bimbingan konseling dan psikologi mahasiswa.\n- Bimbingan karier.\n- Bimbingan belajar.\n- Bimbingan pribadi dan sosial.\n\nLayanan ini membantu mahasiswa memahami potensi diri, menyesuaikan diri dengan lingkungan perguruan tinggi, mengatasi masalah akademik maupun pribadi, serta mempersiapkan masa depan.\n\n## 7. Sumber Informasi\n\nUPT Layanan Bimbingan dan Konseling UNM:\nhttp"
+            },
+            {
+                "rank": 3,
+                "chunk_id": "D18_Panduan_Layanan_Bimbingan_dan_Konseling_UNM_chunk_6",
+                "source": "D18_Panduan_Layanan_Bimbingan_dan_Konseling_UNM.txt",
+                "chunk_index": 6,
+                "rrf_score": 0.014492753623188406,
+                "rerank_score": 2.9204580783843994,
+                "text": "n serta mempersiapkan diri menghadapi dunia kerja.\n\nLayanan ini dapat mencakup:\n- Membantu mahasiswa mengenali bakat, minat, dan kemampuan.\n- Mendukung pemilihan jalur karier yang sesuai.\n- Membantu mahasiswa merencanakan pendidikan lanjutan.\n- Mengembangkan keterampilan yang dibutuhkan dalam dunia profesional.\n- Meningkatkan kesiapan mahasiswa menghadapi dunia kerja.\n\n## 3. Bentuk Pelayanan\n\nUPT LBK UNM menyediakan layanan bimbingan dan konseling dalam beberapa bentuk, antara lain:\n\n- Konseling"
+            },
+            {
+                "rank": 4,
+                "chunk_id": "D18_Panduan_Layanan_Bimbingan_dan_Konseling_UNM_chunk_11",
+                "source": "D18_Panduan_Layanan_Bimbingan_dan_Konseling_UNM.txt",
+                "chunk_index": 11,
+                "rrf_score": 0.02967032967032967,
+                "rerank_score": 2.6923890113830566,
+                "text": "yebutkan bahwa mahasiswa dapat memperoleh layanan konsultasi secara langsung maupun melalui informasi layanan daring.\n\nLokasi layanan yang pernah dipublikasikan:\nMenara Pinisi UNM, lantai 12.\n\nUntuk mengetahui jadwal, alur konsultasi, dan kontak terbaru, mahasiswa disarankan mengakses situs resmi UPT LBK UNM.\n\n## 6. Layanan Bimbingan dan Konseling di Fakultas\n\nSelain layanan tingkat universitas, Fakultas Ilmu Pendidikan UNM juga menyediakan informasi layanan bimbingan dan konseling mahasiswa.\n\nL"
+            },
+            {
+                "rank": 5,
+                "chunk_id": "D04_Sistem_Informasi_Akademik_UNM_chunk_1",
+                "source": "D04_Sistem_Informasi_Akademik_UNM.txt",
+                "chunk_index": 1,
+                "rrf_score": 0.015151515151515152,
+                "rerank_score": 1.7703685760498047,
+                "text": "SISTEM INFORMASI AKADEMIK TERINTEGRASI UNM (SIAKAD)\n\nSIAKAD UNM menyediakan berbagai modul yang mencakup seluruh aspek pengelolaan akademik untuk setiap peran pengguna.\n\nModul Mahasiswa\n\nModul mahasiswa menyediakan layanan KRS online, monitoring nilai, pendaftaran MBKM, bimbingan akademik, dan layanan mahasiswa lainnya.\n\nModul Dosen\n\nModul dosen menyediakan layanan pengelolaan perkuliahan, input nilai, bimbingan akademik, dan pelaporan kegiatan akademik.\n\nModul Operator\n\nModul operator menyediak"
+            }
+        ]
+    },
+    {
+        "id": "Q09",
+        "question": "Apa itu program MBKM dan bagaimana mahasiswa dapat mengikuti program tersebut di UNM?",
+        "target_source": "D09_Panduan_Program_MBKM_UNM.txt",
+        "target_found_in_top5": true,
+        "results": [
+            {
+                "rank": 1,
+                "chunk_id": "D09_Panduan_Program_MBKM_UNM_chunk_12",
+                "source": "D09_Panduan_Program_MBKM_UNM.txt",
+                "chunk_index": 12,
+                "rrf_score": 0.032266458495966696,
+                "rerank_score": 6.044121265411377,
+                "text": "serta dokumen panduan pelaksanaan berbagai kegiatan pembelajaran.\n\nMahasiswa dapat mengakses informasi dan panduan melalui:\n\nPortal MBKM UNM:\nhttps://mbkm.unm.ac.id/\n\nHalaman Kurikulum MBKM:\nhttps://mbkm.unm.ac.id/kurikulum/\n\nHalaman Unduh Panduan:\nhttps://mbkm.unm.ac.id/unduh/\n\n## 6. Catatan\n\nPelaksanaan setiap bentuk kegiatan pembelajaran MBKM mengikuti panduan teknis, ketentuan akademik, dan kebijakan program studi serta universitas yang berlaku.\n\nDokumen ini merupakan rangkuman informasi um"
+            },
+            {
+                "rank": 2,
+                "chunk_id": "D09_Panduan_Program_MBKM_UNM_chunk_11",
+                "source": "D09_Panduan_Program_MBKM_UNM.txt",
+                "chunk_index": 11,
+                "rrf_score": 0.030090497737556562,
+                "rerank_score": 5.452214241027832,
+                "text": "ebih luas.\n- Mengembangkan kompetensi sesuai kebutuhan.\n- Mengenal lingkungan kerja lebih awal.\n- Berinteraksi dengan mahasiswa lintas program studi dan perguruan tinggi.\n- Mengembangkan keterampilan melalui pengalaman nyata.\n- Meningkatkan kesiapan menghadapi dunia kerja.\n\n## 5. Panduan dan Informasi MBKM UNM\n\nPortal resmi MBKM Universitas Negeri Makassar menyediakan informasi program, kurikulum, serta dokumen panduan pelaksanaan berbagai kegiatan pembelajaran.\n\nMahasiswa dapat mengakses inform"
+            },
+            {
+                "rank": 3,
+                "chunk_id": "D09_Panduan_Program_MBKM_UNM_chunk_1",
+                "source": "D09_Panduan_Program_MBKM_UNM.txt",
+                "chunk_index": 1,
+                "rrf_score": 0.028370221327967807,
+                "rerank_score": 5.368354797363281,
+                "text": "# D09 - Panduan Program Merdeka Belajar Kampus Merdeka Universitas Negeri Makassar\n\n## 1. Pengertian MBKM\n\nMerdeka Belajar–Kampus Merdeka (MBKM) merupakan kebijakan pembelajaran yang memberikan kesempatan kepada mahasiswa untuk menguasai berbagai keilmuan dan kompetensi yang dibutuhkan sebagai persiapan memasuki dunia kerja.\n\nUniversitas Negeri Makassar turut melaksanakan program MBKM untuk memberikan kesempatan kepada mahasiswa meningkatkan kompetensi sesuai kebutuhan tanpa meninggalkan kompete"
+            },
+            {
+                "rank": 4,
+                "chunk_id": "D09_Panduan_Program_MBKM_UNM_chunk_2",
+                "source": "D09_Panduan_Program_MBKM_UNM.txt",
+                "chunk_index": 2,
+                "rrf_score": 0.03125763125763126,
+                "rerank_score": 5.323319435119629,
+                "text": "ikan kesempatan kepada mahasiswa meningkatkan kompetensi sesuai kebutuhan tanpa meninggalkan kompetensi utama dari program studi asalnya.\n\nProgram MBKM mendorong mahasiswa memperoleh pengalaman belajar melalui kegiatan di luar ruang kelas, termasuk kegiatan di masyarakat, dunia usaha, dunia industri, dan perguruan tinggi lain.\n\n## 2. Tujuan Program MBKM\n\nProgram MBKM bertujuan untuk:\n\n- Memperkaya pengalaman belajar mahasiswa.\n- Meningkatkan kompetensi sesuai kebutuhan dunia kerja.\n- Mengembangk"
+            },
+            {
+                "rank": 5,
+                "chunk_id": "D09_Panduan_Program_MBKM_UNM_chunk_10",
+                "source": "D09_Panduan_Program_MBKM_UNM.txt",
+                "chunk_index": 10,
+                "rrf_score": 0.014925373134328358,
+                "rerank_score": 4.49267578125,
+                "text": "Kuliah Kerja Nyata Tematik (KKN Tematik) merupakan kegiatan pembelajaran yang melibatkan mahasiswa dalam kegiatan pengembangan masyarakat dan desa.\n\nMahasiswa dapat menerapkan ilmu yang diperoleh selama perkuliahan untuk membantu menyelesaikan permasalahan di masyarakat.\n\n## 4. Manfaat Program MBKM\n\nProgram MBKM memberikan kesempatan kepada mahasiswa untuk:\n\n- Memperoleh pengalaman belajar yang lebih luas.\n- Mengembangkan kompetensi sesuai kebutuhan.\n- Mengenal lingkungan kerja lebih awal.\n- Be"
+            }
+        ]
+    },
+    {
+        "id": "Q10",
+        "question": "Di mana mahasiswa dapat melihat jadwal kegiatan akademik UNM selama tahun 2026?",
+        "target_source": "D12_Kalender_Akademik_UNM_2026.txt",
+        "target_found_in_top5": true,
+        "results": [
+            {
+                "rank": 1,
+                "chunk_id": "D12_Kalender_Akademik_UNM_2026_chunk_2",
+                "source": "D12_Kalender_Akademik_UNM_2026.txt",
+                "chunk_index": 2,
+                "rrf_score": 0.03278688524590164,
+                "rerank_score": 8.457437515258789,
+                "text": "administrasi akademik.\n\nKalender Akademik UNM Tahun 2026 ditetapkan melalui Keputusan Rektor Nomor 2206/UN36/HK/2025 tanggal 17 Desember 2025.\n\n## 2. Kalender Akademik Semester Genap TA 2025/2026\n\nBerikut jadwal kegiatan akademik Semester Genap Tahun Akademik 2025/2026:\n\n- Penyusunan dan pengumuman jadwal perkuliahan: 2–13 Januari 2026.\n- Pendaftaran mahasiswa pindahan dan/atau studi lanjut atau Rekognisi Pembelajaran Lampau (RPL): 2–13 Januari 2026.\n- Pembayaran Uang Kuliah Tunggal (UKT) dan/at"
+            },
+            {
+                "rank": 2,
+                "chunk_id": "D12_Kalender_Akademik_UNM_2026_chunk_7",
+                "source": "D12_Kalender_Akademik_UNM_2026.txt",
+                "chunk_index": 7,
+                "rrf_score": 0.028381642512077296,
+                "rerank_score": 5.847218990325928,
+                "text": "ahun Akademik 2026/2027:\n\n- Penyusunan dan pengumuman jadwal perkuliahan: 1–10 Juli 2026.\n- Pendaftaran mahasiswa pindahan dan/atau studi lanjut atau RPL: 1–10 Juli 2026.\n- Pembayaran UKT dan/atau BPP: 1–17 Juli 2026.\n- Pengisian KRS dan konsultasi Penasihat Akademik: 1 Juli–7 Agustus 2026.\n- Pendaftaran PPL/PLP, PI, Magang, PKL, KKN dan/atau KKL: 2 Juli–7 Agustus 2026.\n- Pengurusan cuti akademik: 2 Juli–28 Agustus 2026.\n- Upacara Dies Natalis UNM ke-65: 1 Agustus 2026.\n- Upacara penyambutan mah"
+            },
+            {
+                "rank": 3,
+                "chunk_id": "D02_Pedoman_Semester_Antara_UNM_2026_chunk_24",
+                "source": "D02_Pedoman_Semester_Antara_UNM_2026.txt",
+                "chunk_index": 24,
+                "rrf_score": 0.014285714285714285,
+                "rerank_score": 5.619719505310059,
+                "text": "Jadwal dan Mekanisme Pelaksanaan  \n1. \nJadwal Pelaksanaan \nNo. \nJadwal \nKegiatan \nKeterangan \n1 \n04 Juni 2026 \nSosialisasi \nFakultas/Jurusan/Prodi \n2 \n04 – 08 Juni 2026 \nPendaftaran \nhttps://registrasi.unm.\nac.id/semesta  \n3 \n04 – 08 Juni 2026 \n- Konsultasi PA/Prodi \n- Penyerahan KRS SA \n(Lampiran 1) \n- Penyerahan pernyataan \ntidak sedang menjalani \nsanksi (Lampiran 2) \nPenasehat Akademik \ndan Prodi/Jurusan \n4 \n09 Juni 2026 \nPengumuman MK dan \nkelas yg dapat \ndilaksanakan \nhttps://registrasi.unm"
+            },
+            {
+                "rank": 4,
+                "chunk_id": "D12_Kalender_Akademik_UNM_2026_chunk_5",
+                "source": "D12_Kalender_Akademik_UNM_2026.txt",
+                "chunk_index": 5,
+                "rrf_score": 0.0304147465437788,
+                "rerank_score": 5.359185218811035,
+                "text": "a sanggah nilai mata kuliah: 13–26 Mei 2026.\n- Evaluasi hasil studi dan/atau masa studi mahasiswa: 29 Mei–5 Juni 2026.\n- Batas akhir Semester Genap TA 2025/2026: 7 Agustus 2026.\n\n## 3. Kalender Akademik Semester Antara Tahun 2026\n\nJadwal kegiatan Semester Antara Tahun 2026 meliputi:\n\n- Pendaftaran dan pembayaran biaya kuliah: 2–5 Juni 2026.\n- Pengisian KRS dan konsultasi Penasihat Akademik: 2–5 Juni 2026.\n- Pengumuman jadwal perkuliahan dan penerbitan daftar hadir: 5–8 Juni 2026.\n- Pelaksanaan p"
+            },
+            {
+                "rank": 5,
+                "chunk_id": "D12_Kalender_Akademik_UNM_2026_chunk_6",
+                "source": "D12_Kalender_Akademik_UNM_2026.txt",
+                "chunk_index": 6,
+                "rrf_score": 0.029138513513513514,
+                "rerank_score": 4.1409525871276855,
+                "text": "ni 2026.\n- Pengumuman jadwal perkuliahan dan penerbitan daftar hadir: 5–8 Juni 2026.\n- Pelaksanaan perkuliahan: 8 Juni–31 Juli 2026.\n- Ujian Akhir Semester Antara: 27–31 Juli 2026.\n- Penginputan nilai akhir semester: 28–31 Juli 2026.\n- Masa sanggah nilai akhir semester: 29 Juli–3 Agustus 2026.\n\n## 4. Kalender Akademik Semester Ganjil TA 2026/2027\n\nBerikut jadwal kegiatan akademik Semester Ganjil Tahun Akademik 2026/2027:\n\n- Penyusunan dan pengumuman jadwal perkuliahan: 1–10 Juli 2026.\n- Pendafta"
+            }
+        ]
+    }
+]

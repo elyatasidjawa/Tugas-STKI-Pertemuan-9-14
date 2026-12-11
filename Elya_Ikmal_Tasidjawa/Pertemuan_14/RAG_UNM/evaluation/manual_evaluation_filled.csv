@@ -1,0 +1,604 @@
+﻿question_id,question,target_source,rank,retrieved_source,chunk_id,chunk_text,relevance_score,relevance_reason
+Q01,Berapa jumlah SKS minimal untuk mengikuti KKN di UNM?,D10_Panduan_Kuliah_Kerja_Nyata_UNM.txt,1,D10_Panduan_Kuliah_Kerja_Nyata_UNM.txt,D10_Panduan_Kuliah_Kerja_Nyata_UNM_chunk_5,"tudi (KRS) dan mengambil mata kuliah KKN untuk KKN Reguler.
+4. Telah mengisi KRS dan mengambil mata kuliah KKN serta PPL untuk KKN PPL Terpadu.
+5. Mendaftarkan diri melalui laman registrasi KKN UNM.
+6. Mengunduh dan mengisi formulir biodata peserta, surat persetujuan jurusan atau program studi, serta surat pernyataan.
+7. Telah menempuh minimal 110 SKS untuk KKN Reguler dan 120 SKS untuk KKN PPL Terpadu.
+8. Tidak sedang menempuh kegiatan akademik lain yang tidak diperbolehkan sesuai ketentuan KKN",2.0,Memuat syarat minimal 110 SKS untuk KKN Reguler dan 120 SKS untuk KKN PPL Terpadu.
+Q01,Berapa jumlah SKS minimal untuk mengikuti KKN di UNM?,D10_Panduan_Kuliah_Kerja_Nyata_UNM.txt,2,D02_Pedoman_Semester_Antara_UNM_2026.txt,D02_Pedoman_Semester_Antara_UNM_2026_chunk_21,"MK non tatap muka (Praktikum, 
+PLP/PKL, KKA/KKN, Magang, dan skripsi). 
+c. MK yang diprogramkan adalah MK pengulangan, kecuali bagi yang 
+memiliki IPK minimal 3,51 dapat memprogram MK baru. 
+d. MK yang diprogramkan oleh mahasiswa maksimal 9 SKS. 
+
+
+--- HALAMAN 6 ---
+Pedoman Pelaksanaan Semester Antara Tahun 2026 | 3 
+ 
+e. Jumlah mahasiswa dalam satu kelas per mata kuliah berada pada interval 
+8-20 orang.  Dalam hal jumlah peserta melebihi interval tersebut, dapat 
+dibuka kelas paralel baru. Ilus",0.0,"Membahas batas SKS Semester Antara, bukan syarat KKN."
+Q01,Berapa jumlah SKS minimal untuk mengikuti KKN di UNM?,D10_Panduan_Kuliah_Kerja_Nyata_UNM.txt,3,D01_Peraturan_Akademik_UNM_2025.txt,D01_Peraturan_Akademik_UNM_2025_chunk_94,"yaratan administrasi lainnya. 
+
+--- HALAMAN 19 ---
+19  
+(3) Mahasiswa pindahan mengikuti perkuliahan di UNM hingga dinyatakan 
+lulus sekurang-kurangnya tiga semester dengan beban studi minimal 40 
+SKS untuk program sarjana dan satu  semester  untuk program magister 
+dan doktor. 
+(4) Masa studi mahasiswa pindahan dari perguruan tinggi lain dihitung 
+mulai pada saat pendaftaran pertama pada perguruan tinggi asalnya. 
+(5) Dalam kondisi tertentu yang bersifat darurat UNM dapat menerima 
+mahasiswa pi",0.0,"Membahas ketentuan mahasiswa pindahan, bukan syarat KKN."
+Q01,Berapa jumlah SKS minimal untuk mengikuti KKN di UNM?,D10_Panduan_Kuliah_Kerja_Nyata_UNM.txt,4,D02_Pedoman_Semester_Antara_UNM_2026.txt,D02_Pedoman_Semester_Antara_UNM_2026_chunk_13,"ng dari 3,51. 
+Semester Antara dapat juga dimanfaatkan oleh mahasiswa yang sisa matakuliahnya 
+tidak lebih dari sembilan SKS yang belum dilulusi, serta oleh mahasiswa yang 
+terancam Drop Out (DO) karena masih adanya beberapa Mata Kuliah (MK) atau 
+beberapa SKS yang belum dilulusi. Pertimbangan itu mendasari sehingga pihak 
+Universitas Negeri Makassar memandang perlu membuka kesempatan bagi 
+mahasiswa untuk mengikuti SA. 
+ 
+Agar pelaksanaan SA di lingkungan UNM berlangsung dalam koridor 
+akademik",0.0,"Membahas Semester Antara dan sisa mata kuliah, bukan syarat KKN."
+Q01,Berapa jumlah SKS minimal untuk mengikuti KKN di UNM?,D10_Panduan_Kuliah_Kerja_Nyata_UNM.txt,5,D01_Peraturan_Akademik_UNM_2025.txt,D01_Peraturan_Akademik_UNM_2025_chunk_160,"gas akhir yang dapat berbentuk skripsi. 
+(4) Mahasiswa pada program magister wajib diberikan  tugas  akhir  dalam  
+bentuk  tesis. 
+(5) Mahasiswa pada  program  doktor wajib diberikan  tugas  akhir  dalam  
+bentuk  disertasi. 
+(6) Mahasiswa dapat mengikuti ujian tugas akhir telah melulusi 
+minimal: 
+a. 104 sks untuk program diploma tiga; 
+b. 138 sks untuk program sarjana/sarjana terapan; 
+c. 39 sks untuk program magister; dan 
+d. 44 sks untuk program doktor. 
+(7) Tugas akhir bebas dari segala be",0.0,"Membahas syarat mengikuti ujian tugas akhir, bukan KKN."
+Q02,Bagaimana cara mengajukan KRS dan mendapatkan persetujuan dosen penasihat akademik?,D16_Panduan_SIAKAD_UNM.txt,1,D16_Panduan_SIAKAD_UNM.txt,D16_Panduan_SIAKAD_UNM_chunk_6,"dalam sistem akademik universitas.
+
+## 7. Cara Melakukan KRS Online
+
+Pengisian KRS melalui SIAKAD UNM dilakukan dengan langkah berikut:
+
+1. Mahasiswa login ke SIAKAD UNM menggunakan akun yang telah terdaftar.
+2. Mahasiswa memilih menu KRS.
+3. Mahasiswa memilih mata kuliah yang ditawarkan sesuai semester dan program studi.
+4. Mahasiswa memeriksa kembali mata kuliah yang dipilih.
+5. KRS dikirim untuk proses verifikasi oleh dosen Penasihat Akademik (PA).
+6. KRS dianggap final setelah memperoleh pe",2.0,Menjelaskan langkah KRS online dan persetujuan PA hingga KRS final.
+Q02,Bagaimana cara mengajukan KRS dan mendapatkan persetujuan dosen penasihat akademik?,D16_Panduan_SIAKAD_UNM.txt,2,D16_Panduan_SIAKAD_UNM.txt,D16_Panduan_SIAKAD_UNM_chunk_7,"uk proses verifikasi oleh dosen Penasihat Akademik (PA).
+6. KRS dianggap final setelah memperoleh persetujuan dosen PA.
+
+Mahasiswa perlu berkonsultasi dengan dosen PA sebelum melakukan pengisian KRS sesuai ketentuan akademik universitas.
+
+## 8. Monitoring Nilai Akademik
+
+SIAKAD UNM menyediakan fitur monitoring nilai yang memungkinkan mahasiswa melihat hasil akademik selama mengikuti perkuliahan.
+
+Mahasiswa dapat menggunakan fitur tersebut untuk memantau perkembangan akademik dan mengevaluasi has",1.0,"Menyebut verifikasi KRS/PA, tetapi fokus utamanya modul dan layanan SIAKAD."
+Q02,Bagaimana cara mengajukan KRS dan mendapatkan persetujuan dosen penasihat akademik?,D16_Panduan_SIAKAD_UNM.txt,3,D16_Panduan_SIAKAD_UNM.txt,D16_Panduan_SIAKAD_UNM_chunk_10,"Bagaimana cara melakukan KRS di SIAKAD?
+
+Mahasiswa login ke SIAKAD, memilih menu KRS, kemudian memilih mata kuliah sesuai semester dan program studi. KRS harus diverifikasi oleh dosen PA sebelum dianggap final.
+
+### Apakah KRS langsung final setelah dipilih?
+
+Tidak. KRS perlu melalui proses verifikasi dan persetujuan dosen PA.
+
+### Apakah SIAKAD mendukung program Kampus Berdampak?
+
+Ya. SIAKAD menyediakan modul untuk pendaftaran, monitoring kegiatan, dan konversi nilai Kampus Berdampak ke mata k",2.0,Langsung menjelaskan proses KRS dan verifikasi dosen PA.
+Q02,Bagaimana cara mengajukan KRS dan mendapatkan persetujuan dosen penasihat akademik?,D16_Panduan_SIAKAD_UNM.txt,4,D04_Sistem_Informasi_Akademik_UNM.txt,D04_Sistem_Informasi_Akademik_UNM_chunk_3,"ses SIAKAD UNM?
+
+SIAKAD UNM dapat diakses melalui website dengan menggunakan akun Google. Setiap pengguna akan memiliki hak akses sesuai dengan perannya, seperti mahasiswa, dosen, dan admin.
+
+2. Bagaimana cara melakukan KRS di SIAKAD?
+
+Mahasiswa dapat melakukan KRS dengan login ke SIAKAD, memilih menu KRS, kemudian memilih mata kuliah yang ditawarkan sesuai dengan semester dan program studi. Setelah itu, KRS harus diverifikasi oleh dosen Pembimbing Akademik (PA) sebelum dianggap final.
+
+3. Bagai",2.0,Menjelaskan akses SIAKAD dan proses KRS yang perlu diverifikasi PA.
+Q02,Bagaimana cara mengajukan KRS dan mendapatkan persetujuan dosen penasihat akademik?,D16_Panduan_SIAKAD_UNM.txt,5,D13_Pedoman_Penulisan_Tugas_Akhir_UNM_2025.txt,D13_Pedoman_Penulisan_Tugas_Akhir_UNM_2025_chunk_8,"4. Judul yang disetujui Penasihat Akademik diajukan kepada Ketua Jurusan atau Program Studi untuk diverifikasi.
+5. Judul yang lolos verifikasi diberikan persetujuan dan calon pembimbing oleh jurusan atau program studi.
+6. Penetapan judul dan pembimbing skripsi dilakukan melalui Surat Keputusan Dekan berdasarkan persetujuan Ketua Jurusan atau Program Studi dan calon pembimbing.
+
+Pembimbing skripsi terdiri atas pembimbing utama dan pembimbing pendamping. Pembimbing utama memiliki bidang keahlian y",0.0,"Membahas persetujuan judul skripsi, bukan pengajuan KRS."
+Q03,Apa saja persyaratan mahasiswa untuk mengikuti wisuda di UNM?,D14_Panduan_Yudisium_dan_Wisuda_UNM.txt,1,D14_Panduan_Yudisium_dan_Wisuda_UNM.txt,D14_Panduan_Yudisium_dan_Wisuda_UNM_chunk_9,"Mahasiswa yang telah dinyatakan lulus yudisium wajib mengikuti wisuda.
+- Jadwal wisuda dapat diselenggarakan lebih dari satu kali dalam satu tahun akademik.
+- Persyaratan administrasi mengikuti ketentuan universitas dan fakultas.
+
+## 8. Informasi Wisuda dan Alumni
+
+Informasi mengenai pendaftaran wisuda, jadwal pelaksanaan, dan persyaratan administrasi dapat diperoleh melalui:
+
+Website Universitas Negeri Makassar:
+https://unm.ac.id/
+
+Prosedur Pendaftaran Ujian Akhir dan Wisuda:
+https://unm.ac.id",1.0,"Menyebut mahasiswa yang lulus yudisium wajib mengikuti wisuda dan administrasi, tetapi tidak merinci persyaratan."
+Q03,Apa saja persyaratan mahasiswa untuk mengikuti wisuda di UNM?,D14_Panduan_Yudisium_dan_Wisuda_UNM.txt,2,D07_Panduan_Layanan_Kemahasiswaan_UNM.txt,D07_Panduan_Layanan_Kemahasiswaan_UNM_chunk_5,"arkan Peraturan Kemahasiswaan UNM, mahasiswa dapat memperoleh beasiswa apabila memenuhi persyaratan yang ditetapkan.
+
+Persyaratan umum yang tercantum meliputi:
+
+- Terdaftar dan aktif mengikuti kegiatan akademik.
+- Kondisi ekonomi orang tua atau wali memenuhi persyaratan beasiswa yang bersangkutan.
+- Memiliki prestasi akademik sesuai persyaratan pemberi beasiswa.
+- Tidak menerima beasiswa atau tunjangan sejenis dari lembaga lain.
+- Berkelakuan baik.
+- Sehat jasmani dan rohani.
+- Bukan pegawai neg",0.0,"Membahas persyaratan beasiswa, bukan wisuda."
+Q03,Apa saja persyaratan mahasiswa untuk mengikuti wisuda di UNM?,D14_Panduan_Yudisium_dan_Wisuda_UNM.txt,3,D14_Panduan_Yudisium_dan_Wisuda_UNM.txt,D14_Panduan_Yudisium_dan_Wisuda_UNM_chunk_8,"an informasi mengenai berbagai layanan akademik dan administrasi, termasuk layanan mahasiswa dan alumni.
+
+## 7. Ketentuan Yudisium dan Wisuda
+
+Beberapa ketentuan umum mengenai yudisium dan wisuda di UNM adalah:
+
+- Mahasiswa harus memenuhi persyaratan akademik sebelum dinyatakan lulus.
+- Yudisium menjadi proses penetapan kelulusan mahasiswa.
+- Wisuda menjadi proses pengukuhan kelulusan mahasiswa.
+- Mahasiswa yang telah dinyatakan lulus yudisium wajib mengikuti wisuda.
+- Jadwal wisuda dapat disele",2.0,Memuat ketentuan akademik umum terkait yudisium dan wisuda.
+Q03,Apa saja persyaratan mahasiswa untuk mengikuti wisuda di UNM?,D14_Panduan_Yudisium_dan_Wisuda_UNM.txt,4,D14_Panduan_Yudisium_dan_Wisuda_UNM.txt,D14_Panduan_Yudisium_dan_Wisuda_UNM_chunk_6,"bukti berita acara yudisium.
+
+Proses pendaftaran wisuda meliputi:
+
+1. Mahasiswa menyelesaikan proses yudisium.
+2. Mahasiswa memperoleh berita acara yudisium.
+3. Mahasiswa melakukan finalisasi administrasi akademik di bagian akademik universitas.
+4. Mahasiswa mendaftarkan diri untuk mengikuti wisuda secara daring melalui sistem registrasi UNM.
+5. Mahasiswa mengikuti pengumuman dan ketentuan pelaksanaan wisuda sesuai periode yang ditetapkan universitas.
+
+Pendaftaran wisuda mengikuti jadwal dan pe",2.0,Menjelaskan tahapan pendaftaran wisuda setelah yudisium dan finalisasi administrasi.
+Q03,Apa saja persyaratan mahasiswa untuk mengikuti wisuda di UNM?,D14_Panduan_Yudisium_dan_Wisuda_UNM.txt,5,D14_Panduan_Yudisium_dan_Wisuda_UNM.txt,D14_Panduan_Yudisium_dan_Wisuda_UNM_chunk_7,"anaan wisuda sesuai periode yang ditetapkan universitas.
+
+Pendaftaran wisuda mengikuti jadwal dan persyaratan yang diumumkan oleh Universitas Negeri Makassar.
+
+## 6. Layanan Wisuda di UNM
+
+Universitas Negeri Makassar menyediakan standar pelayanan publik untuk layanan wisuda mahasiswa.
+
+Informasi mengenai layanan wisuda dapat diakses melalui Unit Layanan Terpadu UNM.
+
+Unit Layanan Terpadu menyediakan informasi mengenai berbagai layanan akademik dan administrasi, termasuk layanan mahasiswa dan alu",2.0,Membahas layanan wisuda dan informasi pendaftaran/jadwal/persyaratan.
+Q04,Berapa maksimal jumlah SKS yang dapat diprogramkan mahasiswa pada Semester Antara UNM?,D02_Pedoman_Semester_Antara_UNM_2026.txt,1,D02_Pedoman_Semester_Antara_UNM_2026.txt,D02_Pedoman_Semester_Antara_UNM_2026_chunk_21,"MK non tatap muka (Praktikum, 
+PLP/PKL, KKA/KKN, Magang, dan skripsi). 
+c. MK yang diprogramkan adalah MK pengulangan, kecuali bagi yang 
+memiliki IPK minimal 3,51 dapat memprogram MK baru. 
+d. MK yang diprogramkan oleh mahasiswa maksimal 9 SKS. 
+
+
+--- HALAMAN 6 ---
+Pedoman Pelaksanaan Semester Antara Tahun 2026 | 3 
+ 
+e. Jumlah mahasiswa dalam satu kelas per mata kuliah berada pada interval 
+8-20 orang.  Dalam hal jumlah peserta melebihi interval tersebut, dapat 
+dibuka kelas paralel baru. Ilus",2.0,Secara langsung menyebut maksimal 9 SKS Semester Antara.
+Q04,Berapa maksimal jumlah SKS yang dapat diprogramkan mahasiswa pada Semester Antara UNM?,D02_Pedoman_Semester_Antara_UNM_2026.txt,2,D02_Pedoman_Semester_Antara_UNM_2026.txt,D02_Pedoman_Semester_Antara_UNM_2026_chunk_13,"ng dari 3,51. 
+Semester Antara dapat juga dimanfaatkan oleh mahasiswa yang sisa matakuliahnya 
+tidak lebih dari sembilan SKS yang belum dilulusi, serta oleh mahasiswa yang 
+terancam Drop Out (DO) karena masih adanya beberapa Mata Kuliah (MK) atau 
+beberapa SKS yang belum dilulusi. Pertimbangan itu mendasari sehingga pihak 
+Universitas Negeri Makassar memandang perlu membuka kesempatan bagi 
+mahasiswa untuk mengikuti SA. 
+ 
+Agar pelaksanaan SA di lingkungan UNM berlangsung dalam koridor 
+akademik",1.0,"Menyebut mahasiswa dengan sisa mata kuliah/SKS tertentu yang dapat memanfaatkan Semester Antara, tetapi tidak menyatakan batas maksimum program."
+Q04,Berapa maksimal jumlah SKS yang dapat diprogramkan mahasiswa pada Semester Antara UNM?,D02_Pedoman_Semester_Antara_UNM_2026.txt,3,D01_Peraturan_Akademik_UNM_2025.txt,D01_Peraturan_Akademik_UNM_2025_chunk_101,"gistrasi Akademik 
+Pasal 19 
+(1) Pada semester I dan II, mahasiswa program diploma tiga, sarjana terapan 
+dan sarjana memprogramkan paling banyak 20 SKS.  
+(2) Setiap mata kuliah tatap muka hanya dapat dilaksanakan apabila 
+diprogramkan oleh sekurang-kurangnya 5 (lima) orang mahasiswa, 
+kecuali dengan pertimbangan khusus oleh dekan/direktur. 
+(3) Beban belajar yang dapat diprogramkan setiap semester oleh mahasiswa 
+menyesuaikan IPS terakhir dengan status aktif setelah melalui dua 
+semester perta",0.0,"Membahas beban SKS semester reguler, bukan Semester Antara."
+Q04,Berapa maksimal jumlah SKS yang dapat diprogramkan mahasiswa pada Semester Antara UNM?,D02_Pedoman_Semester_Antara_UNM_2026.txt,4,D01_Peraturan_Akademik_UNM_2025.txt,D01_Peraturan_Akademik_UNM_2025_chunk_102,"er oleh mahasiswa 
+menyesuaikan IPS terakhir dengan status aktif setelah melalui dua 
+semester pertama untuk mahasiswa program diploma/sarjana  dengan 
+ketentuan sebagai berikut: 
+a. IPS 3,51 - 4,00 maksimum   = 24 SKS 
+b. IPS 2,76 - 3,50 maksimum   = 22 SKS 
+c. IPS 2,00 - 2,75 maksimum   = 20 SKS 
+d. IPS < 2,00 maksimum          = 16 SKS 
+(4) Beban belajar yang dapat diprogramkan tiap semester oleh mahasiswa 
+PPs diatur berdasarkan sistem paket. 
+(5) Rencana studi mahasiswa tiap semester disusu",1.0,"Menyebut sisa mata kuliah maksimal 9 SKS untuk konteks kelayakan mengikuti Semester Antara, bukan batas SKS yang diprogramkan."
+Q04,Berapa maksimal jumlah SKS yang dapat diprogramkan mahasiswa pada Semester Antara UNM?,D02_Pedoman_Semester_Antara_UNM_2026.txt,5,D01_Peraturan_Akademik_UNM_2025.txt,D01_Peraturan_Akademik_UNM_2025_chunk_94,"yaratan administrasi lainnya. 
+
+--- HALAMAN 19 ---
+19  
+(3) Mahasiswa pindahan mengikuti perkuliahan di UNM hingga dinyatakan 
+lulus sekurang-kurangnya tiga semester dengan beban studi minimal 40 
+SKS untuk program sarjana dan satu  semester  untuk program magister 
+dan doktor. 
+(4) Masa studi mahasiswa pindahan dari perguruan tinggi lain dihitung 
+mulai pada saat pendaftaran pertama pada perguruan tinggi asalnya. 
+(5) Dalam kondisi tertentu yang bersifat darurat UNM dapat menerima 
+mahasiswa pi",0.0,"Membahas beban studi mahasiswa pindahan, bukan Semester Antara."
+Q05,Apa persyaratan akademik mahasiswa untuk mengikuti seminar hasil skripsi di UNM?,D13_Pedoman_Penulisan_Tugas_Akhir_UNM_2025.txt,1,D13_Pedoman_Penulisan_Tugas_Akhir_UNM_2025.txt,D13_Pedoman_Penulisan_Tugas_Akhir_UNM_2025_chunk_10,"pembimbing dan penguji memberikan saran serta evaluasi terhadap proposal.
+
+Seminar proposal dapat dilaksanakan apabila memenuhi ketentuan kehadiran pembimbing dan penguji sesuai pedoman.
+
+## 6. Seminar Hasil Penelitian
+
+Seminar hasil merupakan tahapan akademik setelah mahasiswa melaksanakan penelitian dan menyusun hasil penelitian.
+
+Persyaratan seminar hasil skripsi meliputi:
+
+- Terdaftar sebagai mahasiswa aktif UNM.
+- Menyerahkan KHS terakhir, transkrip nilai sementara, dan bukti pembayaran UK",2.0,"Bagian seminar hasil dan persyaratan yang relevan disebutkan, meski teks terpotong."
+Q05,Apa persyaratan akademik mahasiswa untuk mengikuti seminar hasil skripsi di UNM?,D13_Pedoman_Penulisan_Tugas_Akhir_UNM_2025.txt,2,D13_Pedoman_Penulisan_Tugas_Akhir_UNM_2025.txt,D13_Pedoman_Penulisan_Tugas_Akhir_UNM_2025_chunk_11,"mahasiswa aktif UNM.
+- Menyerahkan KHS terakhir, transkrip nilai sementara, dan bukti pembayaran UKT atau SPP.
+- Telah memprogram mata kuliah skripsi pada semester berjalan.
+- Menyerahkan bukti lembar bimbingan minimal delapan kali.
+- Menyampaikan undangan seminar hasil kepada pembimbing dan penguji minimal tiga hari sebelum pelaksanaan.
+- Menyerahkan naskah skripsi dalam bentuk hardcopy sebanyak lima eksemplar atau softcopy atas izin pembimbing.
+
+Persyaratan akademik seminar hasil skripsi meli",2.0,"Memuat persyaratan seminar hasil: status aktif, KHS/transkrip, UKT, bimbingan, undangan, dan naskah."
+Q05,Apa persyaratan akademik mahasiswa untuk mengikuti seminar hasil skripsi di UNM?,D13_Pedoman_Penulisan_Tugas_Akhir_UNM_2025.txt,3,D13_Pedoman_Penulisan_Tugas_Akhir_UNM_2025.txt,D13_Pedoman_Penulisan_Tugas_Akhir_UNM_2025_chunk_4,"k.
+
+### 3.1 Persyaratan Administratif
+
+Persyaratan administratif seminar proposal skripsi meliputi:
+
+- Terdaftar sebagai mahasiswa aktif UNM pada semester berjalan dan dibuktikan dengan KRS.
+- Mengisi formulir pengajuan proposal tugas akhir yang telah ditandatangani mahasiswa dan dosen pembimbing.
+- Menyerahkan fotokopi Kartu Hasil Studi (KHS) terakhir.
+- Menyerahkan transkrip nilai sementara yang telah dilegalisasi oleh program studi atau jurusan.
+- Menyerahkan bukti pembayaran UKT atau SPP sem",0.0,"Membahas persyaratan seminar proposal, bukan seminar hasil."
+Q05,Apa persyaratan akademik mahasiswa untuk mengikuti seminar hasil skripsi di UNM?,D13_Pedoman_Penulisan_Tugas_Akhir_UNM_2025.txt,4,D13_Pedoman_Penulisan_Tugas_Akhir_UNM_2025.txt,D13_Pedoman_Penulisan_Tugas_Akhir_UNM_2025_chunk_12,"lima eksemplar atau softcopy atas izin pembimbing.
+
+Persyaratan akademik seminar hasil skripsi meliputi:
+
+- Telah melulusi seluruh mata kuliah wajib dengan minimal 138 SKS.
+- Naskah skripsi telah disetujui oleh seluruh pembimbing.
+
+## 7. Ujian Akhir Tugas Akhir
+
+Mahasiswa yang telah menyelesaikan laporan tugas akhir dan memperoleh persetujuan dosen pembimbing dapat mendaftarkan diri untuk mengikuti ujian akhir.
+
+Persyaratan administrasi ujian akhir skripsi meliputi:
+
+- Mengajukan pendaftaran uj",2.0,"Memuat syarat akademik seminar hasil, termasuk minimal 138 SKS dan persetujuan pembimbing."
+Q05,Apa persyaratan akademik mahasiswa untuk mengikuti seminar hasil skripsi di UNM?,D13_Pedoman_Penulisan_Tugas_Akhir_UNM_2025.txt,5,D13_Pedoman_Penulisan_Tugas_Akhir_UNM_2025.txt,D13_Pedoman_Penulisan_Tugas_Akhir_UNM_2025_chunk_6,"tiga hari sebelum pelaksanaan.
+
+### 3.2 Persyaratan Akademik
+
+Persyaratan akademik seminar proposal skripsi meliputi:
+
+- Naskah proposal penelitian telah lengkap.
+- Topik penelitian relevan dengan bidang ilmu program studi.
+- Proposal telah disetujui oleh pembimbing untuk diajukan ke seminar.
+- Format penulisan sesuai pedoman akademik atau program studi.
+- Hasil pemeriksaan plagiarisme memiliki tingkat kemiripan maksimal 15%.
+
+## 4. Prosedur Pengajuan Judul Skripsi
+
+Mahasiswa yang akan menyusun",0.0,"Membahas persyaratan seminar proposal, bukan seminar hasil."
+Q06,Bagaimana cara mengakses Sistem Informasi Akademik UNM dan apa saja kegunaannya?,D04_Sistem_Informasi_Akademik_UNM.txt,1,D16_Panduan_SIAKAD_UNM.txt,D16_Panduan_SIAKAD_UNM_chunk_5,"ngelolaan wisuda.
+- Pelaporan data ke Pangkalan Data Pendidikan Tinggi (PDDikti).
+
+## 6. Cara Mengakses SIAKAD UNM
+
+SIAKAD UNM dapat diakses melalui website resmi dengan menggunakan akun Google.
+
+Setiap pengguna memperoleh hak akses sesuai perannya dalam sistem, seperti mahasiswa, dosen, dan administrator.
+
+Pengguna perlu memastikan bahwa akun yang digunakan sesuai dengan akun yang telah terdaftar dalam sistem akademik universitas.
+
+## 7. Cara Melakukan KRS Online
+
+Pengisian KRS melalui SIAKAD U",1.0,"Menjelaskan cara akses SIAKAD, tetapi bagian kegunaan yang terlihat kurang lengkap."
+Q06,Bagaimana cara mengakses Sistem Informasi Akademik UNM dan apa saja kegunaannya?,D04_Sistem_Informasi_Akademik_UNM.txt,2,D04_Sistem_Informasi_Akademik_UNM.txt,D04_Sistem_Informasi_Akademik_UNM_chunk_2,"ilai, bimbingan akademik, dan pelaporan kegiatan akademik.
+
+Modul Operator
+
+Modul operator menyediakan layanan pengelolaan data master, manajemen pengguna, konfigurasi sistem, dan integrasi dengan Feeder DIKTI.
+
+Modul BAAK
+
+Modul BAAK menyediakan layanan administrasi akademik terpusat, pengelolaan registrasi, yudisium, wisuda, dan pelaporan PDDikti.
+
+Pertanyaan Umum (FAQ)
+
+1. Bagaimana cara mengakses SIAKAD UNM?
+
+SIAKAD UNM dapat diakses melalui website dengan menggunakan akun Google. Setiap pen",2.0,Menjelaskan berbagai modul dan kegunaan SIAKAD untuk mahasiswa/dosen/administrasi.
+Q06,Bagaimana cara mengakses Sistem Informasi Akademik UNM dan apa saja kegunaannya?,D04_Sistem_Informasi_Akademik_UNM.txt,3,D04_Sistem_Informasi_Akademik_UNM.txt,D04_Sistem_Informasi_Akademik_UNM_chunk_3,"ses SIAKAD UNM?
+
+SIAKAD UNM dapat diakses melalui website dengan menggunakan akun Google. Setiap pengguna akan memiliki hak akses sesuai dengan perannya, seperti mahasiswa, dosen, dan admin.
+
+2. Bagaimana cara melakukan KRS di SIAKAD?
+
+Mahasiswa dapat melakukan KRS dengan login ke SIAKAD, memilih menu KRS, kemudian memilih mata kuliah yang ditawarkan sesuai dengan semester dan program studi. Setelah itu, KRS harus diverifikasi oleh dosen Pembimbing Akademik (PA) sebelum dianggap final.
+
+3. Bagai",2.0,Memuat cara akses dan contoh kegunaan berupa KRS serta layanan akademik.
+Q06,Bagaimana cara mengakses Sistem Informasi Akademik UNM dan apa saja kegunaannya?,D04_Sistem_Informasi_Akademik_UNM.txt,4,D16_Panduan_SIAKAD_UNM.txt,D16_Panduan_SIAKAD_UNM_chunk_1,"# D16 - Panduan Sistem Informasi Akademik Universitas Negeri Makassar
+
+## 1. Pengertian SIAKAD UNM
+
+Sistem Informasi Akademik (SIAKAD) Universitas Negeri Makassar merupakan sistem informasi terintegrasi yang digunakan untuk mendukung pengelolaan kegiatan akademik mahasiswa, dosen, operator, dan bagian administrasi akademik universitas.
+
+SIAKAD UNM menyediakan berbagai modul yang mencakup pengelolaan akademik sesuai dengan peran pengguna.
+
+Website SIAKAD UNM:
+https://academia.unm.ac.id/v1/
+
+## 2.",2.0,Menjelaskan pengertian SIAKAD dan modul/fitur yang digunakan.
+Q06,Bagaimana cara mengakses Sistem Informasi Akademik UNM dan apa saja kegunaannya?,D04_Sistem_Informasi_Akademik_UNM.txt,5,D16_Panduan_SIAKAD_UNM.txt,D16_Panduan_SIAKAD_UNM_chunk_9,"si nilai kegiatan ke mata kuliah yang disetarakan.
+
+Mahasiswa dapat mendaftar program Kampus Berdampak dari program kementerian maupun program mandiri universitas sesuai ketentuan yang berlaku.
+
+## 10. FAQ SIAKAD UNM
+
+### Bagaimana cara mengakses SIAKAD UNM?
+
+SIAKAD dapat diakses melalui website resmi dengan menggunakan akun Google. Hak akses pengguna disesuaikan dengan perannya dalam sistem.
+
+### Bagaimana cara melakukan KRS di SIAKAD?
+
+Mahasiswa login ke SIAKAD, memilih menu KRS, kemudian memi",1.0,"Memuat cara akses dan FAQ KRS, tetapi tidak menjelaskan seluruh kegunaan SIAKAD."
+Q07,Bagaimana prosedur penerimaan mahasiswa baru di UNM?,D03_Penerimaan_Mahasiswa_Baru_UNM_2026.txt,1,D01_Peraturan_Akademik_UNM_2025.txt,D01_Peraturan_Akademik_UNM_2025_chunk_76,"ram kerja sama 
+(5) Mekanisme penerimaan mahasiswa baru reguler selanjutnya diatur 
+dengan Keputusan Rektor. 
+ 
+Pasal 9 
+(1) Pelamar dapat diterima sebagai mahasiswa program magister dengan 
+persyaratan berijazah sarjana dengan IPK minimal 3,00 dari program 
+studi terakreditasi yang diakui oleh Kementerian. 
+(2) Lulusan program magister UNM dapat diterima pada program magister 
+bidang studi yang tidak sebidang melalui konversi mata kuliah. 
+(3) Penerimaan lulusan program magister untuk mengikuti",0.0,"Bagian yang tampil membahas penerimaan pascasarjana, bukan prosedur penerimaan mahasiswa baru reguler."
+Q07,Bagaimana prosedur penerimaan mahasiswa baru di UNM?,D03_Penerimaan_Mahasiswa_Baru_UNM_2026.txt,2,D01_Peraturan_Akademik_UNM_2025.txt,D01_Peraturan_Akademik_UNM_2025_chunk_74,"an oleh internal fakultas maupun oleh 
+universitas secara keseluruhan. 
+(5) Rektor menetapkan daya tampung masing-masing program studi dengan 
+memperhatikan rencana daya tampung yang diusulkan oleh Dekan. 
+ 
+ 
+ 
+ 
+
+--- HALAMAN 15 ---
+15  
+Bagian Kedua 
+Penerimaan Mahasiswa Baru 
+ 
+Pasal 8 
+(1) Penerimaan mahasiswa baru reguler dapat dilakukan tiap semester. 
+(2) Penerimaan mahasiswa baru reguler program diploma tiga, sarjana, dan 
+sarjana  terapan UNM dilaksanakan melalui Jalur Seleksi Nasional",1.0,"Menyebut daya tampung dan kebijakan penerimaan, tetapi tidak menjelaskan prosedur/jalur secara lengkap."
+Q07,Bagaimana prosedur penerimaan mahasiswa baru di UNM?,D03_Penerimaan_Mahasiswa_Baru_UNM_2026.txt,3,D01_Peraturan_Akademik_UNM_2025.txt,D01_Peraturan_Akademik_UNM_2025_chunk_75,"rogram diploma tiga, sarjana, dan 
+sarjana  terapan UNM dilaksanakan melalui Jalur Seleksi Nasional 
+Berdasarkan Prestasi, Seleksi Nasional Berdasarkan  Tes, Seleksi Mandiri 
+yang disebut sebagai jalur mandiri. 
+(3) Penerimaan Mahasiswa baru program profesi disesuaikan ketentuan 
+yang berlaku. 
+(4) Penerimaan mahasiswa baru reguler Program Pascasarjana melalui Jalur 
+Tes, Jalur Bebas Tes, dan Program kerja sama 
+(5) Mekanisme penerimaan mahasiswa baru reguler selanjutnya diatur 
+dengan Keputusan",2.0,"Menjelaskan jalur penerimaan reguler: SNBP, SNBT, dan Seleksi Mandiri."
+Q07,Bagaimana prosedur penerimaan mahasiswa baru di UNM?,D03_Penerimaan_Mahasiswa_Baru_UNM_2026.txt,4,D03_Penerimaan_Mahasiswa_Baru_UNM_2026.txt,D03_Penerimaan_Mahasiswa_Baru_UNM_2026_chunk_1,"Seleksi Program Sarjana dan Sarjana Terapan Reguler
+UNM membuka Penerimaan Mahasiswa Baru Program Sarjana dan Sarjana Terapan tahun akademik 2026/2027 untuk pendaftar dari lulusan SMA/MA/SMK/sederajat tahun ijazah 2024, 2025, dan 2026. Penerimaan Mahasiswa Baru Program Sarjana dan Sarjana Terapan terdiri dari 3 jalur, yaitu:
+
+Seleksi Nasional Berdasarkan Prestasi (SNBP);
+Seleksi Nasional Berdasarkan Tes (SNBT); dan
+Seleksi Mandiri
+Jadwal Penting
+●●●
+Seleksi Nasional Berdasarkan Prestasi (SNBP)",2.0,Memuat informasi PMB sarjana/sarjana terapan 2026/2027 dan tiga jalur seleksi.
+Q07,Bagaimana prosedur penerimaan mahasiswa baru di UNM?,D03_Penerimaan_Mahasiswa_Baru_UNM_2026.txt,5,D01_Peraturan_Akademik_UNM_2025.txt,D01_Peraturan_Akademik_UNM_2025_chunk_72,"dapat persetujuan dari Senat UNM. 
+ 
+BAB IV 
+PENERIMAAN DAN PERPINDAHAN MAHASISWA 
+ 
+Bagian Kesatu  
+Daya Tampung 
+ 
+Pasal 7 
+(1) Sebelum pelaksanaan pengumuman penerimaan mahasiswa baru, 
+fakultas membuat rencana daya tampung mahasiswa baru dengan 
+mempertimbangkan mutu, sarana, prasarana, dan sumber daya manusia 
+yang tersedia. 
+(2) Daya tampung pada setiap program studi ditetapkan dalam Keputusan 
+Rektor dengan memperhatikan kemampuan sarana, prasarana, dan 
+sumber daya manusia yang dimiliki.",1.0,"Membahas penetapan daya tampung sebagai konteks PMB, bukan prosedur pendaftaran."
+Q08,Apa saja layanan yang dapat dimanfaatkan mahasiswa di perpustakaan UNM?,D06_Panduan_Layanan_Perpustakaan_UNM.txt,1,D18_Panduan_Layanan_Bimbingan_dan_Konseling_UNM.txt,D18_Panduan_Layanan_Bimbingan_dan_Konseling_UNM_chunk_7,"LBK UNM menyediakan layanan bimbingan dan konseling dalam beberapa bentuk, antara lain:
+
+- Konseling individual, yaitu pelayanan yang diberikan kepada individu mahasiswa.
+- Konseling kelompok, yaitu pelayanan yang diberikan kepada kelompok mahasiswa dengan kebutuhan tertentu.
+- Layanan pengembangan diri.
+- Asesmen psikologis.
+- Layanan informasi dan edukasi konseling.
+- Dukungan terhadap permasalahan akademik, karier, dan permasalahan umum.
+
+Mahasiswa dapat memilih layanan sesuai kebutuhan dan p",0.0,"Membahas layanan bimbingan dan konseling, bukan perpustakaan."
+Q08,Apa saja layanan yang dapat dimanfaatkan mahasiswa di perpustakaan UNM?,D06_Panduan_Layanan_Perpustakaan_UNM.txt,2,D18_Panduan_Layanan_Bimbingan_dan_Konseling_UNM.txt,D18_Panduan_Layanan_Bimbingan_dan_Konseling_UNM_chunk_12,"akultas Ilmu Pendidikan UNM juga menyediakan informasi layanan bimbingan dan konseling mahasiswa.
+
+Layanan fakultas mencakup:
+- Bimbingan konseling dan psikologi mahasiswa.
+- Bimbingan karier.
+- Bimbingan belajar.
+- Bimbingan pribadi dan sosial.
+
+Layanan ini membantu mahasiswa memahami potensi diri, menyesuaikan diri dengan lingkungan perguruan tinggi, mengatasi masalah akademik maupun pribadi, serta mempersiapkan masa depan.
+
+## 7. Sumber Informasi
+
+UPT Layanan Bimbingan dan Konseling UNM:
+http",0.0,"Membahas konseling di fakultas, bukan perpustakaan."
+Q08,Apa saja layanan yang dapat dimanfaatkan mahasiswa di perpustakaan UNM?,D06_Panduan_Layanan_Perpustakaan_UNM.txt,3,D18_Panduan_Layanan_Bimbingan_dan_Konseling_UNM.txt,D18_Panduan_Layanan_Bimbingan_dan_Konseling_UNM_chunk_6,"n serta mempersiapkan diri menghadapi dunia kerja.
+
+Layanan ini dapat mencakup:
+- Membantu mahasiswa mengenali bakat, minat, dan kemampuan.
+- Mendukung pemilihan jalur karier yang sesuai.
+- Membantu mahasiswa merencanakan pendidikan lanjutan.
+- Mengembangkan keterampilan yang dibutuhkan dalam dunia profesional.
+- Meningkatkan kesiapan mahasiswa menghadapi dunia kerja.
+
+## 3. Bentuk Pelayanan
+
+UPT LBK UNM menyediakan layanan bimbingan dan konseling dalam beberapa bentuk, antara lain:
+
+- Konseling",0.0,"Membahas layanan pengembangan karier/konseling, bukan perpustakaan."
+Q08,Apa saja layanan yang dapat dimanfaatkan mahasiswa di perpustakaan UNM?,D06_Panduan_Layanan_Perpustakaan_UNM.txt,4,D18_Panduan_Layanan_Bimbingan_dan_Konseling_UNM.txt,D18_Panduan_Layanan_Bimbingan_dan_Konseling_UNM_chunk_11,"yebutkan bahwa mahasiswa dapat memperoleh layanan konsultasi secara langsung maupun melalui informasi layanan daring.
+
+Lokasi layanan yang pernah dipublikasikan:
+Menara Pinisi UNM, lantai 12.
+
+Untuk mengetahui jadwal, alur konsultasi, dan kontak terbaru, mahasiswa disarankan mengakses situs resmi UPT LBK UNM.
+
+## 6. Layanan Bimbingan dan Konseling di Fakultas
+
+Selain layanan tingkat universitas, Fakultas Ilmu Pendidikan UNM juga menyediakan informasi layanan bimbingan dan konseling mahasiswa.
+
+L",0.0,"Membahas lokasi dan layanan bimbingan konseling, bukan perpustakaan."
+Q08,Apa saja layanan yang dapat dimanfaatkan mahasiswa di perpustakaan UNM?,D06_Panduan_Layanan_Perpustakaan_UNM.txt,5,D04_Sistem_Informasi_Akademik_UNM.txt,D04_Sistem_Informasi_Akademik_UNM_chunk_1,"SISTEM INFORMASI AKADEMIK TERINTEGRASI UNM (SIAKAD)
+
+SIAKAD UNM menyediakan berbagai modul yang mencakup seluruh aspek pengelolaan akademik untuk setiap peran pengguna.
+
+Modul Mahasiswa
+
+Modul mahasiswa menyediakan layanan KRS online, monitoring nilai, pendaftaran MBKM, bimbingan akademik, dan layanan mahasiswa lainnya.
+
+Modul Dosen
+
+Modul dosen menyediakan layanan pengelolaan perkuliahan, input nilai, bimbingan akademik, dan pelaporan kegiatan akademik.
+
+Modul Operator
+
+Modul operator menyediak",0.0,"Membahas layanan SIAKAD, bukan layanan perpustakaan."
+Q09,Apa itu program MBKM dan bagaimana mahasiswa dapat mengikuti program tersebut di UNM?,D09_Panduan_Program_MBKM_UNM.txt,1,D09_Panduan_Program_MBKM_UNM.txt,D09_Panduan_Program_MBKM_UNM_chunk_12,"serta dokumen panduan pelaksanaan berbagai kegiatan pembelajaran.
+
+Mahasiswa dapat mengakses informasi dan panduan melalui:
+
+Portal MBKM UNM:
+https://mbkm.unm.ac.id/
+
+Halaman Kurikulum MBKM:
+https://mbkm.unm.ac.id/kurikulum/
+
+Halaman Unduh Panduan:
+https://mbkm.unm.ac.id/unduh/
+
+## 6. Catatan
+
+Pelaksanaan setiap bentuk kegiatan pembelajaran MBKM mengikuti panduan teknis, ketentuan akademik, dan kebijakan program studi serta universitas yang berlaku.
+
+Dokumen ini merupakan rangkuman informasi um",1.0,"Memberi tautan portal dan panduan MBKM, tetapi tidak menjelaskan definisi atau langkah ikut secara rinci."
+Q09,Apa itu program MBKM dan bagaimana mahasiswa dapat mengikuti program tersebut di UNM?,D09_Panduan_Program_MBKM_UNM.txt,2,D09_Panduan_Program_MBKM_UNM.txt,D09_Panduan_Program_MBKM_UNM_chunk_11,"ebih luas.
+- Mengembangkan kompetensi sesuai kebutuhan.
+- Mengenal lingkungan kerja lebih awal.
+- Berinteraksi dengan mahasiswa lintas program studi dan perguruan tinggi.
+- Mengembangkan keterampilan melalui pengalaman nyata.
+- Meningkatkan kesiapan menghadapi dunia kerja.
+
+## 5. Panduan dan Informasi MBKM UNM
+
+Portal resmi MBKM Universitas Negeri Makassar menyediakan informasi program, kurikulum, serta dokumen panduan pelaksanaan berbagai kegiatan pembelajaran.
+
+Mahasiswa dapat mengakses inform",1.0,"Menjelaskan manfaat MBKM dan tempat memperoleh panduan, tetapi tidak cukup detail tentang prosedur ikut."
+Q09,Apa itu program MBKM dan bagaimana mahasiswa dapat mengikuti program tersebut di UNM?,D09_Panduan_Program_MBKM_UNM.txt,3,D09_Panduan_Program_MBKM_UNM.txt,D09_Panduan_Program_MBKM_UNM_chunk_1,"# D09 - Panduan Program Merdeka Belajar Kampus Merdeka Universitas Negeri Makassar
+
+## 1. Pengertian MBKM
+
+Merdeka Belajar–Kampus Merdeka (MBKM) merupakan kebijakan pembelajaran yang memberikan kesempatan kepada mahasiswa untuk menguasai berbagai keilmuan dan kompetensi yang dibutuhkan sebagai persiapan memasuki dunia kerja.
+
+Universitas Negeri Makassar turut melaksanakan program MBKM untuk memberikan kesempatan kepada mahasiswa meningkatkan kompetensi sesuai kebutuhan tanpa meninggalkan kompete",2.0,Menjelaskan definisi MBKM dan pelaksanaan program di UNM secara umum.
+Q09,Apa itu program MBKM dan bagaimana mahasiswa dapat mengikuti program tersebut di UNM?,D09_Panduan_Program_MBKM_UNM.txt,4,D09_Panduan_Program_MBKM_UNM.txt,D09_Panduan_Program_MBKM_UNM_chunk_2,"ikan kesempatan kepada mahasiswa meningkatkan kompetensi sesuai kebutuhan tanpa meninggalkan kompetensi utama dari program studi asalnya.
+
+Program MBKM mendorong mahasiswa memperoleh pengalaman belajar melalui kegiatan di luar ruang kelas, termasuk kegiatan di masyarakat, dunia usaha, dunia industri, dan perguruan tinggi lain.
+
+## 2. Tujuan Program MBKM
+
+Program MBKM bertujuan untuk:
+
+- Memperkaya pengalaman belajar mahasiswa.
+- Meningkatkan kompetensi sesuai kebutuhan dunia kerja.
+- Mengembangk",2.0,Menjelaskan kegiatan pembelajaran di luar kelas dan tujuan program MBKM.
+Q09,Apa itu program MBKM dan bagaimana mahasiswa dapat mengikuti program tersebut di UNM?,D09_Panduan_Program_MBKM_UNM.txt,5,D09_Panduan_Program_MBKM_UNM.txt,D09_Panduan_Program_MBKM_UNM_chunk_10,"Kuliah Kerja Nyata Tematik (KKN Tematik) merupakan kegiatan pembelajaran yang melibatkan mahasiswa dalam kegiatan pengembangan masyarakat dan desa.
+
+Mahasiswa dapat menerapkan ilmu yang diperoleh selama perkuliahan untuk membantu menyelesaikan permasalahan di masyarakat.
+
+## 4. Manfaat Program MBKM
+
+Program MBKM memberikan kesempatan kepada mahasiswa untuk:
+
+- Memperoleh pengalaman belajar yang lebih luas.
+- Mengembangkan kompetensi sesuai kebutuhan.
+- Mengenal lingkungan kerja lebih awal.
+- Be",1.0,"Menyebut contoh KKN Tematik dan manfaat MBKM, tetapi tidak menjelaskan keseluruhan program/prosedur."
+Q10,Di mana mahasiswa dapat melihat jadwal kegiatan akademik UNM selama tahun 2026?,D12_Kalender_Akademik_UNM_2026.txt,1,D12_Kalender_Akademik_UNM_2026.txt,D12_Kalender_Akademik_UNM_2026_chunk_2,"administrasi akademik.
+
+Kalender Akademik UNM Tahun 2026 ditetapkan melalui Keputusan Rektor Nomor 2206/UN36/HK/2025 tanggal 17 Desember 2025.
+
+## 2. Kalender Akademik Semester Genap TA 2025/2026
+
+Berikut jadwal kegiatan akademik Semester Genap Tahun Akademik 2025/2026:
+
+- Penyusunan dan pengumuman jadwal perkuliahan: 2–13 Januari 2026.
+- Pendaftaran mahasiswa pindahan dan/atau studi lanjut atau Rekognisi Pembelajaran Lampau (RPL): 2–13 Januari 2026.
+- Pembayaran Uang Kuliah Tunggal (UKT) dan/at",2.0,Memuat kalender akademik 2026 dan jadwal semester genap.
+Q10,Di mana mahasiswa dapat melihat jadwal kegiatan akademik UNM selama tahun 2026?,D12_Kalender_Akademik_UNM_2026.txt,2,D12_Kalender_Akademik_UNM_2026.txt,D12_Kalender_Akademik_UNM_2026_chunk_7,"ahun Akademik 2026/2027:
+
+- Penyusunan dan pengumuman jadwal perkuliahan: 1–10 Juli 2026.
+- Pendaftaran mahasiswa pindahan dan/atau studi lanjut atau RPL: 1–10 Juli 2026.
+- Pembayaran UKT dan/atau BPP: 1–17 Juli 2026.
+- Pengisian KRS dan konsultasi Penasihat Akademik: 1 Juli–7 Agustus 2026.
+- Pendaftaran PPL/PLP, PI, Magang, PKL, KKN dan/atau KKL: 2 Juli–7 Agustus 2026.
+- Pengurusan cuti akademik: 2 Juli–28 Agustus 2026.
+- Upacara Dies Natalis UNM ke-65: 1 Agustus 2026.
+- Upacara penyambutan mah",2.0,Memuat jadwal kegiatan akademik semester ganjil 2026/2027.
+Q10,Di mana mahasiswa dapat melihat jadwal kegiatan akademik UNM selama tahun 2026?,D12_Kalender_Akademik_UNM_2026.txt,3,D02_Pedoman_Semester_Antara_UNM_2026.txt,D02_Pedoman_Semester_Antara_UNM_2026_chunk_24,"Jadwal dan Mekanisme Pelaksanaan  
+1. 
+Jadwal Pelaksanaan 
+No. 
+Jadwal 
+Kegiatan 
+Keterangan 
+1 
+04 Juni 2026 
+Sosialisasi 
+Fakultas/Jurusan/Prodi 
+2 
+04 – 08 Juni 2026 
+Pendaftaran 
+https://registrasi.unm.
+ac.id/semesta  
+3 
+04 – 08 Juni 2026 
+- Konsultasi PA/Prodi 
+- Penyerahan KRS SA 
+(Lampiran 1) 
+- Penyerahan pernyataan 
+tidak sedang menjalani 
+sanksi (Lampiran 2) 
+Penasehat Akademik 
+dan Prodi/Jurusan 
+4 
+09 Juni 2026 
+Pengumuman MK dan 
+kelas yg dapat 
+dilaksanakan 
+https://registrasi.unm",1.0,"Memuat jadwal Semester Antara 2026, hanya sebagian kalender akademik."
+Q10,Di mana mahasiswa dapat melihat jadwal kegiatan akademik UNM selama tahun 2026?,D12_Kalender_Akademik_UNM_2026.txt,4,D12_Kalender_Akademik_UNM_2026.txt,D12_Kalender_Akademik_UNM_2026_chunk_5,"a sanggah nilai mata kuliah: 13–26 Mei 2026.
+- Evaluasi hasil studi dan/atau masa studi mahasiswa: 29 Mei–5 Juni 2026.
+- Batas akhir Semester Genap TA 2025/2026: 7 Agustus 2026.
+
+## 3. Kalender Akademik Semester Antara Tahun 2026
+
+Jadwal kegiatan Semester Antara Tahun 2026 meliputi:
+
+- Pendaftaran dan pembayaran biaya kuliah: 2–5 Juni 2026.
+- Pengisian KRS dan konsultasi Penasihat Akademik: 2–5 Juni 2026.
+- Pengumuman jadwal perkuliahan dan penerbitan daftar hadir: 5–8 Juni 2026.
+- Pelaksanaan p",2.0,Memuat bagian kalender akademik 2026 termasuk jadwal Semester Antara.
+Q10,Di mana mahasiswa dapat melihat jadwal kegiatan akademik UNM selama tahun 2026?,D12_Kalender_Akademik_UNM_2026.txt,5,D12_Kalender_Akademik_UNM_2026.txt,D12_Kalender_Akademik_UNM_2026_chunk_6,"ni 2026.
+- Pengumuman jadwal perkuliahan dan penerbitan daftar hadir: 5–8 Juni 2026.
+- Pelaksanaan perkuliahan: 8 Juni–31 Juli 2026.
+- Ujian Akhir Semester Antara: 27–31 Juli 2026.
+- Penginputan nilai akhir semester: 28–31 Juli 2026.
+- Masa sanggah nilai akhir semester: 29 Juli–3 Agustus 2026.
+
+## 4. Kalender Akademik Semester Ganjil TA 2026/2027
+
+Berikut jadwal kegiatan akademik Semester Ganjil Tahun Akademik 2026/2027:
+
+- Penyusunan dan pengumuman jadwal perkuliahan: 1–10 Juli 2026.
+- Pendafta",2.0,Memuat jadwal Semester Antara dan kalender semester ganjil 2026/2027.

@@ -1,0 +1,138 @@
+# D16 - Panduan Sistem Informasi Akademik Universitas Negeri Makassar
+
+## 1. Pengertian SIAKAD UNM
+
+Sistem Informasi Akademik (SIAKAD) Universitas Negeri Makassar merupakan sistem informasi terintegrasi yang digunakan untuk mendukung pengelolaan kegiatan akademik mahasiswa, dosen, operator, dan bagian administrasi akademik universitas.
+
+SIAKAD UNM menyediakan berbagai modul yang mencakup pengelolaan akademik sesuai dengan peran pengguna.
+
+Website SIAKAD UNM:
+https://academia.unm.ac.id/v1/
+
+## 2. Modul Mahasiswa
+
+Modul mahasiswa menyediakan layanan akademik yang dapat digunakan untuk mendukung aktivitas perkuliahan.
+
+Fitur modul mahasiswa meliputi:
+
+- Pengisian Kartu Rencana Studi (KRS) secara daring.
+- Monitoring nilai akademik.
+- Pendaftaran program Merdeka Belajar Kampus Merdeka (MBKM).
+- Bimbingan akademik.
+- Layanan mahasiswa lainnya.
+
+## 3. Modul Dosen
+
+Modul dosen digunakan untuk mendukung pengelolaan kegiatan akademik dan pembelajaran.
+
+Fitur modul dosen meliputi:
+
+- Pengelolaan perkuliahan.
+- Input nilai mahasiswa.
+- Bimbingan akademik.
+- Pelaporan kegiatan akademik.
+
+## 4. Modul Operator
+
+Modul operator digunakan untuk pengelolaan administrasi sistem akademik.
+
+Fitur modul operator meliputi:
+
+- Pengelolaan data master.
+- Manajemen pengguna.
+- Konfigurasi sistem.
+- Integrasi dengan Feeder DIKTI.
+
+## 5. Modul Biro Akademik dan Kemahasiswaan (BAAK)
+
+Modul BAAK digunakan untuk mendukung administrasi akademik terpusat di lingkungan universitas.
+
+Fitur modul BAAK meliputi:
+
+- Pengelolaan registrasi akademik.
+- Administrasi akademik mahasiswa.
+- Pengelolaan yudisium.
+- Pengelolaan wisuda.
+- Pelaporan data ke Pangkalan Data Pendidikan Tinggi (PDDikti).
+
+## 6. Cara Mengakses SIAKAD UNM
+
+SIAKAD UNM dapat diakses melalui website resmi dengan menggunakan akun Google.
+
+Setiap pengguna memperoleh hak akses sesuai perannya dalam sistem, seperti mahasiswa, dosen, dan administrator.
+
+Pengguna perlu memastikan bahwa akun yang digunakan sesuai dengan akun yang telah terdaftar dalam sistem akademik universitas.
+
+## 7. Cara Melakukan KRS Online
+
+Pengisian KRS melalui SIAKAD UNM dilakukan dengan langkah berikut:
+
+1. Mahasiswa login ke SIAKAD UNM menggunakan akun yang telah terdaftar.
+2. Mahasiswa memilih menu KRS.
+3. Mahasiswa memilih mata kuliah yang ditawarkan sesuai semester dan program studi.
+4. Mahasiswa memeriksa kembali mata kuliah yang dipilih.
+5. KRS dikirim untuk proses verifikasi oleh dosen Penasihat Akademik (PA).
+6. KRS dianggap final setelah memperoleh persetujuan dosen PA.
+
+Mahasiswa perlu berkonsultasi dengan dosen PA sebelum melakukan pengisian KRS sesuai ketentuan akademik universitas.
+
+## 8. Monitoring Nilai Akademik
+
+SIAKAD UNM menyediakan fitur monitoring nilai yang memungkinkan mahasiswa melihat hasil akademik selama mengikuti perkuliahan.
+
+Mahasiswa dapat menggunakan fitur tersebut untuk memantau perkembangan akademik dan mengevaluasi hasil belajar pada setiap semester.
+
+## 9. Pengelolaan Program Kampus Berdampak
+
+SIAKAD UNM menyediakan modul khusus untuk pengelolaan program Kampus Berdampak (KD).
+
+Modul ini mendukung:
+
+- Pendaftaran program Kampus Berdampak.
+- Monitoring kegiatan mahasiswa.
+- Pengelolaan aktivitas program.
+- Konversi nilai kegiatan ke mata kuliah yang disetarakan.
+
+Mahasiswa dapat mendaftar program Kampus Berdampak dari program kementerian maupun program mandiri universitas sesuai ketentuan yang berlaku.
+
+## 10. FAQ SIAKAD UNM
+
+### Bagaimana cara mengakses SIAKAD UNM?
+
+SIAKAD dapat diakses melalui website resmi dengan menggunakan akun Google. Hak akses pengguna disesuaikan dengan perannya dalam sistem.
+
+### Bagaimana cara melakukan KRS di SIAKAD?
+
+Mahasiswa login ke SIAKAD, memilih menu KRS, kemudian memilih mata kuliah sesuai semester dan program studi. KRS harus diverifikasi oleh dosen PA sebelum dianggap final.
+
+### Apakah KRS langsung final setelah dipilih?
+
+Tidak. KRS perlu melalui proses verifikasi dan persetujuan dosen PA.
+
+### Apakah SIAKAD mendukung program Kampus Berdampak?
+
+Ya. SIAKAD menyediakan modul untuk pendaftaran, monitoring kegiatan, dan konversi nilai Kampus Berdampak ke mata kuliah yang disetarakan.
+
+## 11. Sumber Informasi
+
+Website Sistem Informasi Akademik UNM:
+https://academia.unm.ac.id/v1/
+
+Website Biro Akademik dan Kemahasiswaan UNM:
+https://bak.unm.ac.id/
+
+## 12. Catatan
+
+Dokumen ini merupakan rangkuman informasi dari portal SIAKAD UNM.
+
+Fitur, prosedur, dan hak akses sistem dapat berubah mengikuti pembaruan aplikasi serta kebijakan akademik universitas.
+
+## Sumber
+
+Universitas Negeri Makassar. Sistem Informasi Akademik Terintegrasi UNM.
+
+https://academia.unm.ac.id/v1/
+
+Universitas Negeri Makassar. Biro Akademik dan Kemahasiswaan.
+
+https://bak.unm.ac.id/

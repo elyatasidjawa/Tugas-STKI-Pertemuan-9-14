@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Chatbot RAG UNM</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f1f5f9;
+            color: #1e293b;
+        }
+
+        header {
+            background: #123c69;
+            color: white;
+            padding: 25px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+        }
+
+        header p {
+            margin-bottom: 0;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 40px auto;
+            padding: 20px;
+        }
+
+        .chat-box {
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px #00000010;
+        }
+
+        label {
+            font-weight: bold;
+        }
+
+        textarea {
+            width: 100%;
+            padding: 15px;
+            margin-top: 12px;
+            border: 1px solid #cbd5e1;
+            border-radius: 8px;
+            font-size: 16px;
+            resize: vertical;
+        }
+
+        button {
+            background: #123c69;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 16px;
+            margin-top: 15px;
+        }
+
+        button:hover {
+            background: #1d568e;
+        }
+
+        .answer {
+            margin-top: 25px;
+            padding: 20px;
+            background: #eff6ff;
+            border-left: 5px solid #123c69;
+            border-radius: 8px;
+            line-height: 1.7;
+            white-space: pre-line;
+        }
+
+        .sources {
+            margin-top: 20px;
+            padding: 15px;
+            background: #f8fafc;
+            border-radius: 8px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            color: #64748b;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Chatbot Informasi Akademik UNM</h1>
+    <p>Mini Retrieval-Augmented Generation (RAG)</p>
+</header>
+
+<div class="container">
+
+    <div class="chat-box">
+
+        <h2>Tanyakan Informasi UNM</h2>
+
+        <form method="POST">
+
+            <label for="question">
+                Masukkan pertanyaan:
+            </label>
+
+            <textarea
+                id="question"
+                name="question"
+                rows="3"
+                placeholder="Contoh: Berapa jumlah SKS minimal untuk mengikuti KKN Reguler?"
+                required
+            >{{ question }}</textarea>
+
+            <button type="submit">
+                Cari Jawaban
+            </button>
+
+        </form>
+
+        {% if answer %}
+
+        <div class="answer">
+
+            <h3>Jawaban Chatbot</h3>
+
+            {{ answer }}
+
+        </div>
+
+        <div class="sources">
+
+            <h3>Sumber Dokumen</h3>
+
+            <ul>
+                {% for source in sources %}
+                    <li>{{ source }}</li>
+                {% endfor %}
+            </ul>
+
+        </div>
+
+        {% endif %}
+
+    </div>
+
+</div>
+
+<footer>
+    Sistem Temu Kembali Informasi | Universitas Negeri Makassar
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,180 @@
+# D20 - Panduan Pendataan dan Pengembangan Prestasi Mahasiswa Universitas Negeri Makassar
+
+## 1. Pengertian Prestasi Mahasiswa
+
+Prestasi mahasiswa merupakan pencapaian yang diperoleh mahasiswa melalui kegiatan akademik maupun nonakademik, seperti kompetisi, penelitian, karya ilmiah, inovasi, organisasi, dan kegiatan pengembangan masyarakat.
+
+Prestasi mahasiswa dapat menjadi bentuk pengembangan kompetensi, kreativitas, kemampuan bekerja sama, serta kontribusi mahasiswa terhadap lingkungan kampus dan masyarakat.
+
+Universitas Negeri Makassar mendukung pengembangan prestasi mahasiswa melalui berbagai kegiatan dan program yang mendorong mahasiswa untuk berpartisipasi dalam kompetisi, penelitian, inovasi, dan aktivitas pengembangan diri.
+
+## 2. Portal Prestasi Mahasiswa
+
+Portal Prestasi Mahasiswa Fakultas Teknik UNM merupakan sistem informasi yang digunakan untuk menampilkan dan mengelola data prestasi mahasiswa di lingkungan Fakultas Teknik.
+
+Portal ini menampilkan beberapa informasi, antara lain:
+- Daftar prestasi mahasiswa terbaru.
+- Kategori dan jenis kegiatan mahasiswa.
+- Prestasi berdasarkan skala kompetisi.
+- Rekap pengajuan prestasi.
+- Status penerimaan pengajuan prestasi.
+- Statistik prestasi mahasiswa.
+- Peringkat mahasiswa berdasarkan poin prestasi.
+
+Portal prestasi membantu dokumentasi pencapaian mahasiswa dan menyediakan informasi mengenai perkembangan prestasi yang telah tercatat dalam sistem.
+
+## 3. Kategori Kegiatan dan Prestasi Mahasiswa
+
+Kegiatan mahasiswa yang ditampilkan dalam portal prestasi Fakultas Teknik UNM mencakup beberapa kategori.
+
+### 3.1 Lomba dan Prestasi
+
+Kategori ini mencakup pencapaian mahasiswa dalam berbagai kompetisi atau perlombaan.
+
+Prestasi dapat berupa:
+- Juara dalam kompetisi.
+- Finalis perlombaan.
+- Penghargaan dalam kegiatan tertentu.
+- Pencapaian pada kompetisi tingkat regional, nasional, maupun internasional.
+
+### 3.2 Program Holistik Pembinaan dan Pemberdayaan Desa
+
+Program ini merupakan kegiatan mahasiswa yang berorientasi pada pembinaan dan pemberdayaan masyarakat desa.
+
+Mahasiswa dapat mengembangkan program yang melibatkan masyarakat untuk membantu menyelesaikan permasalahan dan meningkatkan potensi desa.
+
+### 3.3 Lomba Inovasi Digital Mahasiswa
+
+Kategori ini mencakup kegiatan kompetisi yang berkaitan dengan inovasi dan pengembangan teknologi digital.
+
+Kegiatan dapat mendorong mahasiswa mengembangkan solusi berbasis teknologi, kreativitas, dan kemampuan pemecahan masalah.
+
+### 3.4 Mahasiswa Berdampak
+
+Kategori Mahasiswa Berdampak mencakup program atau kegiatan mahasiswa yang diarahkan untuk memberikan kontribusi dan dampak kepada masyarakat.
+
+Kegiatan dapat melibatkan pengembangan solusi, inovasi, serta pemberdayaan masyarakat sesuai dengan program yang diselenggarakan.
+
+### 3.5 Lomba Karya Tulis Ilmiah
+
+Kategori ini mencakup kompetisi yang berkaitan dengan penulisan karya ilmiah.
+
+Mahasiswa dapat mengembangkan kemampuan:
+- Menyusun karya ilmiah.
+- Melakukan penelitian.
+- Menganalisis permasalahan.
+- Menyampaikan gagasan berdasarkan hasil kajian.
+- Mengembangkan solusi terhadap permasalahan tertentu.
+
+### 3.6 Kompetisi Jembatan Indonesia
+
+Kompetisi Jembatan Indonesia merupakan kegiatan kompetisi mahasiswa yang berkaitan dengan perancangan dan pengembangan jembatan.
+
+Kegiatan ini mendorong kemampuan teknis, kreativitas, perancangan, dan penerapan ilmu pengetahuan dalam bidang konstruksi.
+
+### 3.7 Pekan Ilmiah Mahasiswa Nasional
+
+Pekan Ilmiah Mahasiswa Nasional (PIMNAS) merupakan ajang ilmiah tingkat nasional yang melibatkan mahasiswa dari berbagai perguruan tinggi.
+
+Kegiatan ini menjadi wadah bagi mahasiswa untuk menampilkan hasil penelitian, inovasi, dan pengembangan gagasan ilmiah.
+
+### 3.8 Seminar, Kuliah Umum, dan Focus Group Discussion
+
+Kategori ini mencakup kegiatan pengembangan wawasan dan pengetahuan mahasiswa melalui seminar, kuliah umum, dan diskusi kelompok terarah.
+
+Kegiatan tersebut dapat mendukung pengembangan kompetensi, pertukaran pengetahuan, dan peningkatan kemampuan akademik maupun profesional.
+
+## 4. Skala Prestasi Mahasiswa
+
+Portal Prestasi Mahasiswa Fakultas Teknik UNM menampilkan prestasi berdasarkan beberapa skala.
+
+### 4.1 Skala Regional
+
+Prestasi regional merupakan pencapaian dalam kompetisi atau kegiatan yang cakupannya berada pada tingkat regional.
+
+### 4.2 Skala Nasional
+
+Prestasi nasional merupakan pencapaian mahasiswa dalam kegiatan atau kompetisi yang cakupannya tingkat nasional.
+
+### 4.3 Skala Internasional
+
+Prestasi internasional merupakan pencapaian mahasiswa dalam kegiatan atau kompetisi yang melibatkan cakupan internasional.
+
+Skala prestasi dapat digunakan untuk mengelompokkan pencapaian mahasiswa berdasarkan cakupan kegiatan yang diikuti.
+
+## 5. Pendataan dan Verifikasi Prestasi
+
+Portal prestasi Fakultas Teknik UNM menampilkan data prestasi yang telah diverifikasi serta rekap pengajuan prestasi yang sedang berjalan.
+
+Sistem menampilkan status pengajuan yang telah diterima dan yang masih menunggu proses.
+
+Pendataan prestasi membantu:
+- Mendokumentasikan pencapaian mahasiswa.
+- Menyediakan informasi prestasi yang telah tercatat.
+- Memantau perkembangan pengajuan kegiatan.
+- Menampilkan statistik prestasi mahasiswa.
+- Mendukung evaluasi kegiatan dan pengembangan prestasi.
+
+Data yang ditampilkan dalam portal merupakan data yang tercatat pada sistem dan dapat berubah seiring pembaruan informasi.
+
+## 6. Statistik dan Peringkat Prestasi
+
+Portal Prestasi Mahasiswa Fakultas Teknik UNM menyediakan statistik prestasi mahasiswa.
+
+Informasi yang ditampilkan meliputi:
+- Jumlah prestasi yang diterima.
+- Jumlah pengajuan yang masih menunggu.
+- Jumlah mahasiswa yang tercatat aktif dalam sistem prestasi.
+- Total poin prestasi.
+- Peringkat mahasiswa berdasarkan akumulasi poin.
+- Jumlah pencapaian yang tercatat pada masing-masing mahasiswa.
+
+Peringkat prestasi merupakan informasi yang dihitung berdasarkan data dan poin yang tercatat dalam sistem.
+
+Peringkat tersebut tidak secara otomatis menggambarkan keseluruhan kemampuan akademik mahasiswa karena prestasi akademik dan kompetensi mahasiswa dapat dinilai melalui berbagai aspek.
+
+## 7. Manfaat Pengembangan Prestasi Mahasiswa
+
+Pengembangan prestasi mahasiswa memberikan manfaat bagi mahasiswa maupun perguruan tinggi.
+
+### Bagi Mahasiswa
+- Mengembangkan kompetensi akademik dan nonakademik.
+- Meningkatkan kreativitas dan kemampuan inovasi.
+- Melatih kemampuan bekerja sama.
+- Meningkatkan pengalaman mengikuti kompetisi.
+- Mengembangkan kemampuan penelitian dan penulisan ilmiah.
+- Membangun portofolio pencapaian.
+- Meningkatkan kesiapan menghadapi dunia kerja.
+
+### Bagi Perguruan Tinggi
+- Mendokumentasikan pencapaian mahasiswa.
+- Mendorong budaya kompetisi dan inovasi.
+- Mendukung pengembangan kegiatan kemahasiswaan.
+- Menampilkan perkembangan prestasi mahasiswa.
+- Menjadi bahan evaluasi program pengembangan mahasiswa.
+
+## 8. Akses Informasi Prestasi Mahasiswa
+
+Portal Prestasi Mahasiswa Fakultas Teknik Universitas Negeri Makassar:
+
+https://prestasi-ft.unm.ac.id/
+
+Portal tersebut menyediakan informasi mengenai pencapaian mahasiswa, kategori kegiatan, statistik prestasi, dan peringkat berdasarkan data yang tercatat dalam sistem.
+
+## 9. Catatan
+
+Dokumen ini merupakan rangkuman informasi berdasarkan Portal Prestasi Mahasiswa Fakultas Teknik Universitas Negeri Makassar.
+
+Portal yang menjadi sumber dokumen ini memiliki ruang lingkup Fakultas Teknik. Informasi mengenai fitur pendataan, pengajuan, verifikasi, dan peringkat tidak dapat langsung dianggap berlaku untuk seluruh fakultas di UNM.
+
+Data prestasi, statistik, dan peringkat dapat berubah sesuai pembaruan sistem.
+
+## Sumber
+
+Portal Prestasi Mahasiswa Fakultas Teknik Universitas Negeri Makassar.
+
+https://prestasi-ft.unm.ac.id/
+
+Universitas Negeri Makassar.
+
+https://unm.ac.id/

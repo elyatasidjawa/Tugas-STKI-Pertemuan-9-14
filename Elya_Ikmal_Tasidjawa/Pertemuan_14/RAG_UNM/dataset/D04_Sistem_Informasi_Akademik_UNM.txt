@@ -1,0 +1,35 @@
+SISTEM INFORMASI AKADEMIK TERINTEGRASI UNM (SIAKAD)
+
+SIAKAD UNM menyediakan berbagai modul yang mencakup seluruh aspek pengelolaan akademik untuk setiap peran pengguna.
+
+Modul Mahasiswa
+
+Modul mahasiswa menyediakan layanan KRS online, monitoring nilai, pendaftaran MBKM, bimbingan akademik, dan layanan mahasiswa lainnya.
+
+Modul Dosen
+
+Modul dosen menyediakan layanan pengelolaan perkuliahan, input nilai, bimbingan akademik, dan pelaporan kegiatan akademik.
+
+Modul Operator
+
+Modul operator menyediakan layanan pengelolaan data master, manajemen pengguna, konfigurasi sistem, dan integrasi dengan Feeder DIKTI.
+
+Modul BAAK
+
+Modul BAAK menyediakan layanan administrasi akademik terpusat, pengelolaan registrasi, yudisium, wisuda, dan pelaporan PDDikti.
+
+Pertanyaan Umum (FAQ)
+
+1. Bagaimana cara mengakses SIAKAD UNM?
+
+SIAKAD UNM dapat diakses melalui website dengan menggunakan akun Google. Setiap pengguna akan memiliki hak akses sesuai dengan perannya, seperti mahasiswa, dosen, dan admin.
+
+2. Bagaimana cara melakukan KRS di SIAKAD?
+
+Mahasiswa dapat melakukan KRS dengan login ke SIAKAD, memilih menu KRS, kemudian memilih mata kuliah yang ditawarkan sesuai dengan semester dan program studi. Setelah itu, KRS harus diverifikasi oleh dosen Pembimbing Akademik (PA) sebelum dianggap final.
+
+3. Bagaimana pengelolaan program Kampus Berdampak di SIAKAD?
+
+SIAKAD menyediakan modul khusus untuk pengelolaan Kampus Berdampak (KD), mulai dari pendaftaran program, monitoring kegiatan, hingga konversi nilai KD ke mata kuliah yang disetarakan. Mahasiswa dapat mendaftar program KD baik dari Kemendikbudristek maupun program mandiri universitas.
+
+Sumber: https://academia.unm.ac.id/v1/
